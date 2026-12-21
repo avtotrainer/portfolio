@@ -1,0 +1,19 @@
+{%- assign p = include.post -%}
+{%- assign tag = p.tags | first -%}
+{%- assign words = p.content | strip_html | number_of_words -%}
+{%- assign mins = words | divided_by: 150 | plus: 1 -%}
+<a class="card post-card{% if include.featured %} post-card--featured{% endif %}" href="{{ p.url | relative_url }}" data-tag="{{ tag }}">
+  {%- if p.image and p.image != '/assets/images/og.jpg' %}
+  <img class="post-card__img" src="{{ p.image | relative_url }}" alt="" loading="lazy">
+  {%- endif %}
+  <span class="post-card__body">
+    <span class="meta">
+      {%- if tag %}<span class="tag">{{ tag }}</span>{% endif %}
+      <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%Y·%m·%d' }}</time>
+      <span>· {{ mins }} წთ</span>
+    </span>
+    <strong class="post-card__title">{{ p.title }}</strong>
+    <span class="post-card__excerpt">{{ p.excerpt | strip_html | strip | truncatewords: 32 }}</span>
+    <span class="post-card__more">წაკითხვა →</span>
+  </span>
+</a>

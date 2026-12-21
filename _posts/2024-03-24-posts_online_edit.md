@@ -1,6 +1,7 @@
 ---
 layout: post
 title: OnLine Edit
+tags: [ვებ]
 ---
 ## პოსტების რედაქტირების ონლაინ რესურსები
 

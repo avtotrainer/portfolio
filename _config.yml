@@ -57,7 +57,7 @@ defaults:
       layout: post
 
 # ბლოგი
-paginate: 10
+paginate: 30
 permalink: /blog/:year/:title/
 paginate_path: /blog/page:num/
 

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: NvChad ᲜᲐᲕᲘᲒᲐᲪᲘᲐ 
+tags: [გარემო]
 ---
 
 
