@@ -63,7 +63,7 @@
 // ბლოგის ფილტრი თემების მიხედვით
 (function () {
   var btns = document.querySelectorAll('.chip-btn[data-filter]');
-  var cards = document.querySelectorAll('#posts .post-card');
+  var cards = document.querySelectorAll('[data-filter-grid] .post-card');
   var empty = document.querySelector('.filters-empty');
   if (!btns.length) return;
   function apply(tag) {

@@ -1,0 +1,22 @@
+{%- assign d = include.doc -%}
+{%- case d.collection -%}
+  {%- when 'python' -%}{%- assign sec = 'პითონი' -%}
+  {%- when 'linux' -%}{%- assign sec = 'ლინუქსი' -%}
+  {%- when 'envi' -%}{%- assign sec = 'გარემო' -%}
+  {%- else -%}{%- assign sec = 'სტატია' -%}
+{%- endcase -%}
+{%- assign text = d.content | strip_html | normalize_whitespace -%}
+{%- assign words = text | number_of_words -%}
+{%- assign mins = words | divided_by: 150 | plus: 1 -%}
+<a class="card post-card" href="{% if d.redirect %}{{ d.redirect }}{% else %}{{ d.url | relative_url }}{% endif %}" data-tag="{{ sec }}">
+  {%- if d.image and d.image != '/assets/images/og.jpg' %}
+  <img class="post-card__img" src="{{ d.image | relative_url }}" alt="" loading="lazy">
+  {%- endif %}
+  <span class="post-card__body">
+    <span class="meta"><span class="tag">{{ sec }}</span><span>{{ mins }} წთ</span></span>
+    <strong class="post-card__title">{{ d.title }}</strong>
+    {%- if d.description %}<span class="post-card__desc">{{ d.description }}</span>{% endif %}
+    <span class="post-card__excerpt">{{ text | truncatewords: 30 }}</span>
+    <span class="post-card__more">წაკითხვა →</span>
+  </span>
+</a>

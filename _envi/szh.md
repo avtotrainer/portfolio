@@ -2,6 +2,7 @@
 layout: post
 title: SZH ᲒᲐᲠᲔᲛᲝ
 description: ᲢᲔᲠᲛᲘᲜᲐᲚᲘᲡ ᲒᲐᲠᲔᲛᲝ
+index: false
 ---
 
 ### ტერმინალის გარემო

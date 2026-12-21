@@ -13,7 +13,7 @@ lead: "მოკლე ჩანიშვნები ყოველდღი�
   {%- endfor %}
 </div>
 
-<div class="post-grid" id="posts">
+<div class="post-grid" id="posts" data-filter-grid>
   {%- for post in paginator.posts %}
   {%- if forloop.first and paginator.page == 1 %}
   {% include post-card.html post=post featured=true %}
