@@ -3,7 +3,7 @@
 {%- assign words = p.content | strip_html | number_of_words -%}
 {%- assign mins = words | divided_by: 150 | plus: 1 -%}
 <a class="card post-card{% if include.featured %} post-card--featured{% endif %}" href="{{ p.url | relative_url }}" data-tag="{{ tag }}">
-  {%- if p.image %}
+  {%- if p.image and p.image != '/assets/images/og.jpg' %}
   <img class="post-card__img" src="{{ p.image | relative_url }}" alt="" loading="lazy">
   {%- endif %}
   <span class="post-card__body">
