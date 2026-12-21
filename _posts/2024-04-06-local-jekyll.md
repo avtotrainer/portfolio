@@ -14,7 +14,7 @@ image: "assets/images/posts/local-jekyll.webp"
 Jekyll-ი დაწერილია Ruby-ზე, ამიტომ გვჭირდება მისი ინსტალაცია:
 
 ```
-sudo pacman -Syu Ruby
+sudo pacman -Syu ruby
 ```
 შემდეგ საჭირო პაკეტებიც:
 

@@ -4,6 +4,8 @@ title: ᲪᲕᲐᲚᲔᲑᲐᲓᲘ ᲨᲠᲘᲤᲢᲔᲑᲘ
 description: ვარიაციები ერთი და იგივე შრიფტიდან
 image: "assets/images/guides/variable_fonts.webp"
 ---
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wdth,wght@62.5..100,100..900&family=Noto+Serif+Georgian:wdth,wght@62.5..100,100..900&display=swap">
+
 
 [მეზობელ სტატიაში](https://pf.din.ge/articles/google-fonts/) დავწერე Google-ის კოლექციაში არსებულ ორად ორ ქართულ შრიფტზე. Google fonts არის სისტემა, რომელიც შრიფტის ერთი სახელის ქვეშ შრიფტების მთელ კოლექციას იყენებს. ასე დიზაინერს აძლევს საშუალებას გამიოყენოს რამოდენიმე დამატებითი თვისება, ერთერთი ესაა შრიფტის წონა:
 
@@ -64,22 +66,22 @@ image: "assets/images/guides/variable_fonts.webp"
 
 Google Fonts-ის შრიფტების შესაფასებლად დავაკვირდეთ შემდეგ ტექსტებს სხვადასხვა ენაზე (სხვადასხვა UTF-8 დიაპაზონი).
 
-<div class="h1-serif">ᲚᲝᲠᲔᲜ ᲘᲑᲡᲣᲛ ᲓᲝᲚᲝᲠ ᲐᲛᲔᲢ</div>
+<div class="h1-serif">ᲚᲝᲠᲔᲛ ᲘᲞᲡᲣᲛ ᲓᲝᲚᲝᲠ ᲐᲛᲔᲢ</div>
 
-<div class="h1-serif">LOREN IBSUM DOLOR AMET</div>
+<div class="h1-serif">LOREM IPSUM DOLOR AMET</div>
 
-<div class="h1-serif">ЛОРЕН ИПСУМ ДОЛОР АМЕТ</div>
+<div class="h1-serif">ᲛᲗᲐᲕᲠᲣᲚᲘ ᲡᲐᲗᲐᲣᲠᲘᲡ ᲜᲘᲛᲣᲨᲘ</div>
 
 ამ ტექსტების სტილი იდენტურია და მათი შრიფტის ოჯახი არის `Noto Serif Georgian`
 
 ხოლო შემდეგი სამი ხაზის კი `Noto Sans Georgian`:
 
 
-<div class="h1-sans">ᲚᲝᲠᲔᲜ ᲘᲑᲡᲣᲛ ᲓᲝᲚᲝᲠ ᲐᲛᲔᲢ</div>
+<div class="h1-sans">ᲚᲝᲠᲔᲛ ᲘᲞᲡᲣᲛ ᲓᲝᲚᲝᲠ ᲐᲛᲔᲢ</div>
 
-<div class="h1-sans">LOREN IBSUM DOLOR AMET</div>
+<div class="h1-sans">LOREM IPSUM DOLOR AMET</div>
 
-<div class="h1-sans">ЛОРЕН ИПСУМ ДОЛОР АМЕТ</div>
+<div class="h1-sans">ᲛᲗᲐᲕᲠᲣᲚᲘ ᲡᲐᲗᲐᲣᲠᲘᲡ ᲜᲘᲛᲣᲨᲘ</div>
 
 ენების განსხვავების მიუხედავად ტექსტების სტილის მსგავსება უდაოა. ქართული ტექსტებიან კონტენტში ყოველთვის ასე არ არის. ქართული Web შრიფტებით მყისიერად ასეთი ეშედეგის მიღება არაა ადვილი. როგორ აკეთებს ამას Google, შეიძლება ნახოთ css ფაილში, [ბმულზე](https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wdth,wght@62.5..100,100..900&family=Noto+Serif+Georgian:wght@100..900&display=swap). ყველა განსხვავებული შემთხვევისათვის Google იყენებს სხვადასხვა შრიფტებს, ხოლო რომელი შრიფტი უნდა იქნას გამოყენებული, ამას წყვეტს ბრაუზერი კონტენტიდან გამოდინარე.
 
