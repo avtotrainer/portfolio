@@ -443,6 +443,24 @@ b += cloud(1020, 480, .9, PAPER) + txt(1020, 490, 'ssh.github.com', 20, INK, 700
 b += f'<rect x="820" y="120" width="320" height="150" rx="12" fill="#151D21"/>' + txt(845, 165, 'Host github.com', 20, '#C8A4F5') + txt(865, 200, 'Hostname ssh.github.com', 18, '#E8EEEC') + txt(865, 235, 'Port 443', 20, MINT, 700)
 scenes['posts/ssh-443'] = svg('net', b, 'ssh :443')
 
+# CSS-ის საწყისები — იგივე HTML სტილის გარეშე და სტილით
+b = window(70, 110, 400, 400, title='index.html')
+b += txt(100, 200, 'გამარჯობა!', 30, INK, 700) + txt(100, 240, 'მთავარი ჩემ შესახებ', 18, '#1A0DAB')
+b += lines(100, 280, [320, 300, 330, 200], '#C9D3D0', gap=26, h=8)
+b += lines(100, 400, [300, 280, 150], '#C9D3D0', gap=26, h=8)
+b += f'<rect x="500" y="200" width="200" height="190" rx="16" fill="{INK}"/>' + txt(520, 245, '.card {', 20, '#C8A4F5', 700)
+b += txt(540, 280, 'padding', 18, MINT) + txt(540, 310, 'radius', 18, MINT) + txt(540, 340, 'color', 18, AMBER) + txt(520, 372, '}', 20, '#C8A4F5', 700)
+b += arrow(705, 295, 745, 295, INK, 5)
+b += window(760, 90, 380, 440, title='style.css ✓')
+b += f'<rect x="760" y="134" width="380" height="396" fill="#F6F3EA"/>'
+b += geo(790, 195, 'გამარჯობა!', 28, INK, 800)
+for i, w in enumerate((70, 90, 80)):
+    b += f'<rect x="{790 + i * 100}" y="215" width="{w}" height="10" rx="5" fill="{TEAL}"/>'
+for i in range(2):
+    b += f'<rect x="{790 + i * 165}" y="255" width="150" height="240" rx="16" fill="{PAPER}" stroke="#E2DCCB"/>'
+    b += f'<rect x="{806 + i * 165}" y="272" width="118" height="70" rx="10" fill="{(MINT, AMBER)[i]}"/>' + lines(806 + i * 165, 362, [110, 90, 100, 70], '#C9D3D0', gap=24, h=8)
+scenes['guides/css-basics'] = svg('web', b, 'css')
+
 # ───────────────────────── გენერაცია ─────────────────────────
 def chrome():
     for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
