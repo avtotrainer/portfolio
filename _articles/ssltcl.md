@@ -2,6 +2,7 @@
 layout: post
 title: SSL/TLS
 description: სერთიფიკატი გაცნობა, შესავალი
+image: "assets/images/guides/ssltcl.webp"
 ---
 
 

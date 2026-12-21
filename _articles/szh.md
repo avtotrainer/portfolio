@@ -2,6 +2,7 @@
 layout: post
 title: SZH გარემო
 description: ტერმინალის გარემო
+image: "assets/images/guides/szh.webp"
 ---
 
 

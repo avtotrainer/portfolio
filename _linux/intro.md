@@ -2,6 +2,7 @@
 layout: post
 title: "Linux-ების მიმოხილვა"
 description: Linux-ები დანიშნულების მიხედვით
+image: "assets/images/guides/linux_intro.webp"
 ---
 
 # ოპერაციული სისტემა Linux

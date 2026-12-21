@@ -3,6 +3,7 @@ layout: post
 title: SZH ᲒᲐᲠᲔᲛᲝ
 description: ᲢᲔᲠᲛᲘᲜᲐᲚᲘᲡ ᲒᲐᲠᲔᲛᲝ
 index: false
+image: "assets/images/guides/szh.webp"
 ---
 
 ### ტერმინალის გარემო

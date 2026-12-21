@@ -2,6 +2,7 @@
 layout: post
 title: KeyCode
 description: კლავიატურის კოდები
+image: "assets/images/guides/xev.webp"
 ---
 
 ### ᲙᲚᲐᲕᲘᲐᲢᲣᲠᲘᲡ ᲙᲝᲓᲔᲑᲘ

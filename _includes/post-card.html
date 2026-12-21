@@ -8,12 +8,12 @@
   {%- endif %}
   <span class="post-card__body">
     <span class="meta">
-      {%- if tag %}<span class="tag">{{ tag }}</span>{% endif %}
+      {%- if tag %}<span class="tag mt">{{ tag }}</span>{% endif %}
       <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%Y·%m·%d' }}</time>
       <span>· {{ mins }} წთ</span>
     </span>
     <strong class="post-card__title mt">{{ p.title }}</strong>
     <span class="post-card__excerpt">{{ p.excerpt | strip_html | strip | truncatewords: 32 }}</span>
-    <span class="post-card__more">წაკითხვა →</span>
+    <span class="post-card__more mt">წაკითხვა →</span>
   </span>
 </a>

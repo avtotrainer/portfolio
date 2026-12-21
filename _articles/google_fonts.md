@@ -2,6 +2,7 @@
 layout: post
 title: Google ᲨᲠᲘᲤᲢᲘ
 description: ქართული შრიფტის გამოყენების ისტორია
+image: "assets/images/guides/google_fonts.webp"
 ---
 
 # ᲥᲐᲠᲗᲣᲚᲘ ᲨᲠᲘᲤᲢᲘᲡ ᲒᲐᲛᲝᲧᲔᲜᲔᲑᲘᲡ ᲘᲡᲢᲝᲠᲘᲐ
