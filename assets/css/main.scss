@@ -339,13 +339,13 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 .level--გამოცდილი::before { background: #E8735A; }
 
 /* ── სტატიის პასპორტი ── */
-.passport { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px 24px; padding: 18px 22px; margin: 0 0 28px; }
+.passport { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: 14px 36px; padding: 18px 22px; margin: 0 0 28px; }
 .passport__item { margin: 0; min-width: 0; }
-.passport__item--wide, .passport__item--goal { grid-column: span 2; }
+.passport__item--goal { grid-column: 1 / -1; padding-top: 12px; border-top: 1px dashed var(--line); }
 .passport dt { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
 .passport dd { margin: 0; font-size: 15px; line-height: 1.45; }
 .passport__item--goal dd { font-weight: 600; color: var(--accent); }
-@media (max-width: 560px) { .passport__item--wide, .passport__item--goal { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .passport { grid-template-columns: max-content minmax(0, 1fr); } .passport__item--wide, .passport__item--goal { grid-column: 1 / -1; } }
 
 /* ── სასწავლო გზა სტატიაში ── */
 .pathbox { margin: 0 0 16px; padding: 0; overflow: hidden; }
