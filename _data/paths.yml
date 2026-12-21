@@ -10,6 +10,7 @@
   steps:
     - { url: /articles/markdown/, title: Markdown — ტექსტის ენა }
     - { url: /blog/2024/ease_site/, title: პირველი საიტი GitHub Pages-ზე }
+    - { url: /articles/css-basics/, title: CSS — საიტის გალამაზება }
     - { url: /articles/jekyll/, title: Jekyll — საიტი Markdown ფაილებიდან }
     - { url: /blog/2024/posts_online_edit/, title: პოსტების წერა ბრაუზერიდან }
     - { url: /blog/2024/local-jekyll/, title: Jekyll შენს კომპიუტერზე }

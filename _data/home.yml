@@ -5,6 +5,7 @@ topics:
     title: ვებ-საიტები
     links:
       - { title: Markdown, url: /articles/markdown/ }
+      - { title: CSS-ის საწყისები, url: /articles/css-basics/ }
       - { title: Jekyll, url: /articles/jekyll/ }
       - { title: SASS, url: /blog/2024/sass/ }
       - { title: CSS, url: /blog/2024/ecss/ }
