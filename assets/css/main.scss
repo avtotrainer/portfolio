@@ -295,3 +295,21 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .year-group + .year-group { margin-top: 56px; }
 .year-group__head { display: flex; align-items: baseline; gap: 16px; padding-bottom: 12px; margin-bottom: 24px; border-bottom: 2px solid var(--ink); font-size: clamp(30px, 4vw, 44px); }
 .year-group__head small { font-family: var(--sans); font-size: 15px; font-weight: 500; color: var(--muted); }
+
+/* „ეს საიტი“ */
+.about-block + .about-block { margin-top: 64px; }
+.about-block__title { font-size: clamp(24px, 3vw, 30px); margin-bottom: 20px; }
+.about-block .section__head { margin-bottom: 20px; align-items: baseline; }
+.about-block .section__head .about-block__title { margin-bottom: 0; }
+.about-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.about-steps li { padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 4px solid var(--accent); font-size: 15px; line-height: 1.6; }
+.about-steps strong { font-family: var(--serif); font-size: 21px; }
+.about-steps__n { font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--accent); }
+.about-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.about-stat { padding: 24px; display: flex; flex-direction: column; gap: 6px; }
+.about-stat strong { font-family: var(--serif); font-size: 40px; line-height: 1.1; }
+.about-stat span { font-size: 15px; color: var(--muted); line-height: 1.5; }
+.about-stat--accent { background: var(--accent); border-color: var(--accent); }
+.about-stat--accent strong, .about-stat--accent span { color: var(--paper); }
+.about-why { padding: 24px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.6; }
+.about-why strong { font-family: var(--serif); font-size: 20px; line-height: 1.3; }

@@ -2,38 +2,47 @@
 layout: page
 title: როგორ არის აწყობილი ეს საიტი
 kicker: ეს საიტი
-lead: სტატიკური საიტი Markdown ფაილებიდან — უფასო ჰოსტინგით და საკუთარი დომენით.
+lead: სტატიკური საიტი Markdown ფაილებიდან — უფასო ჰოსტინგით, საკუთარი დომენით და HTTPS-ით.
 permalink: /about/
 ---
+{%- assign howto = "" | split: "" -%}
+{%- assign urls = "/articles/jekyll/,/blog/2024/posts_online_edit/,/blog/2024/local-jekyll/,/blog/2024/github_hosting/,/blog/2024/ghub_https/,/envi/this_site/" | split: "," -%}
+{%- assign everything = site.documents -%}
+{%- for u in urls -%}{%- assign d = everything | where: "url", u | first -%}{%- if d -%}{%- assign howto = howto | push: d -%}{%- endif -%}{%- endfor -%}
 
-<div class="prose" markdown="1">
+<section class="about-block">
+  <h2 class="about-block__title">ოთხი ნაბიჯი</h2>
+  <ol class="about-steps">
+    <li class="card"><span class="about-steps__n">01</span><strong>Markdown</strong><span class="muted">კონტენტი უბრალო ტექსტურ ფაილებშია. Markdown გამარტივებული HTML-ია — ახალი ინფორმაციის დასამატებლად საკმარისია ტექსტური ფაილის დაწერა.</span></li>
+    <li class="card"><span class="about-steps__n">02</span><strong>Jekyll</strong><span class="muted">სტატიკური საიტების პოპულარული გენერატორი Markdown-ს სრულფასოვან HTML-ად თარგმნის.</span></li>
+    <li class="card"><span class="about-steps__n">03</span><strong>GitHub Pages</strong><span class="muted">GitHub-ის უფასო ჰოსტინგი. ცვლილება რეპოზიტორიში — და საიტი ავტომატურად ახლდება.</span></li>
+    <li class="card"><span class="about-steps__n">04</span><strong>din.ge + HTTPS</strong><span class="muted">ჩემი .ge დომენი მიბმულია GitHub-ზე, DNS-ს ვმართავ Cloudflare-ში, SSL/TLS სერტიფიკატი კი ავტომატურია.</span></li>
+  </ol>
+</section>
 
-ჩემი სწავლებების ძირითადი თემა სხვადასხვა მეთოდით **ვებ-საიტების** აწყობაა. ეს საიტიც სტატიკური საიტის მაგალითია: მისი კონტენტი **Markdown** ფაილებისგან შედგება. ეს ფორმატი გამარტივებული HTML-ია, ამიტომ ახალი ინფორმაციის დასამატებლად საკმარისია უბრალო ტექსტური ფაილის დაწერა.
+<section class="about-block">
+  <h2 class="about-block__title">რა ღირს</h2>
+  <div class="about-stats">
+    <div class="card about-stat"><strong>0 ₾</strong><span>ჰოსტინგი GitHub Pages-ზე</span></div>
+    <div class="card about-stat"><strong>∞</strong><span>din.ge-ს ქვედომენები და საიტები</span></div>
+    <div class="card about-stat"><strong>HTTPS</strong><span>სერტიფიკატი ავტომატურად, ყველა საიტისთვის</span></div>
+    <div class="card about-stat about-stat--accent"><strong>30 ₾</strong><span>წელიწადში — მხოლოდ .ge დომენის საფასური</span></div>
+  </div>
+</section>
 
-## Jekyll
+<section class="about-block">
+  <h2 class="about-block__title">რატომ სტატიკური საიტი</h2>
+  <div class="post-grid">
+    <div class="card about-why"><span class="tag">სისწრაფე</span><strong>გვერდი წინასწარ არის აწყობილი</strong><span class="muted">დინამიკური საიტებისგან განსხვავებით, ჩატვირთვა არ არის დამოკიდებული პროგრამის კოდზე, სერვერის სიმძლავრესა და კავშირის ხარისხზე.</span></div>
+    <div class="card about-why"><span class="tag">სიმარტივე</span><strong>განახლება კოდში ჩარევის გარეშე</strong><span class="muted">გენერატორი საშუალებას იძლევა, საიტი განაახლო ისე, როგორც დინამიკური საიტების შემთხვევაში — ახალი ტექსტური ფაილით.</span></div>
+    <div class="card about-why"><span class="tag">ეკონომია</span><strong>საკმარისია უმრავლესობისთვის</strong><span class="muted">საიტების უმეტესობა სტატიკური საიტის შესაძლებლობებში ეტევა — მინიმალური დანახარჯით, როგორც ფულის, ისე დროის.</span></div>
+  </div>
+</section>
 
-საიტი აწყობილია სტატიკური საიტების პოპულარული გენერატორით — [Jekyll](https://jekyllrb.com/docs/)-ით. ავტორის საქმე მხოლოდ Markdown ფორმატში ტექსტის დაწერაა, რომელსაც შემდეგ გენერატორი სრულფასოვან HTML-ად თარგმნის.
-
-## ჰოსტინგი და დომენი
-
-ამ ტექნოლოგიას მხარს უჭერს [GitHub](https://github.com), ამიტომ ვიყენებ მის უფასო ჰოსტინგს — GitHub Pages-ს, რომელზეც ჩემი `.ge` დომენი (din.ge) არის მიბმული. DNS-ს ვმართავ [Cloudflare](https://www.cloudflare.com)-ში.
-
-din.ge-ზე შემიძლია შეუზღუდავი რაოდენობის ქვედომენის შექმნა, GitHub-ზე ჰოსტინგი კი უფასოა. საბოლოოდ, შემიძლია შეუზღუდავი რაოდენობის საიტის განთავსება და ამის ხარჯი წელიწადში მხოლოდ **30 ლარია** — `.ge` დომენის წლიური საფასური.
-
-GitHub Pages ავტომატურად უზრუნველყოფს SSL/TLS სერტიფიკატებს ყველა განთავსებული საიტისთვის, მათ შორის საკუთარ დომენზე მიბმულისთვისაც.
-
-## რატომ სტატიკური საიტი
-
-სტატიკური საიტის უპირატესობა ჩატვირთვის სისწრაფეა. დინამიკური საიტებისგან განსხვავებით, გვერდი წინასწარ არის აწყობილი და არ არის დამოკიდებული პროგრამის კოდზე, სერვერის სიმძლავრესა და კავშირის ხარისხზე.
-
-სტატიკური საიტების გენერატორები ისეთ შესაძლებლობებსაც იძლევა, როგორიცაა საიტის განახლება კოდში ჩარევის გარეშე — თითქმის ისე, როგორც დინამიკური საიტების შემთხვევაში.
-
-საიტების უმრავლესობა სტატიკური საიტის შესაძლებლობებში ეტევა. ამიტომ ეს ტექნოლოგია საინტერესოა ყველასთვის, ვისაც საიტის მართვა მარტივად და მინიმალური დანახარჯით სჭირდება — როგორც ფულის, ისე დროის.
-
-## გააკეთეთ თავად
-
-ტექნოლოგიის გამართვა შეგიძლიათ ამ საიტზე განთავსებული სახელმძღვანელოების დახმარებით — დაიწყეთ [სასწავლო გზით](/#path). ამავე საიტზე ვათავსებ ყველა ჩანაწერს, რომელსაც პროფესიული საქმიანობისას ვაკეთებ.
-
-საიტის კოდი ღიაა: [github.com/avtotrainer/portfolio](https://github.com/avtotrainer/portfolio).
-
-</div>
+<section class="about-block">
+  <div class="section__head">
+    <h2 class="about-block__title">გააკეთეთ თავად</h2>
+    <a class="more" href="https://github.com/avtotrainer/portfolio">საიტის კოდი GitHub-ზე →</a>
+  </div>
+  {% include card-grid.html docs=howto %}
+</section>

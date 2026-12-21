@@ -4,6 +4,7 @@
   {%- when 'linux' -%}{%- assign sec = 'ლინუქსი' -%}
   {%- when 'envi' -%}{%- assign sec = 'გარემო' -%}
   {%- when 'projects' -%}{%- assign sec = 'სკოლა' -%}
+  {%- when 'posts' -%}{%- assign sec = d.tags | first | default: 'ბლოგი' -%}
   {%- else -%}{%- assign sec = 'სტატია' -%}
 {%- endcase -%}
 {%- assign text = d.content | strip_html | normalize_whitespace -%}
