@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Nvchadhad ᲜᲐᲕᲘᲒᲐᲪᲘᲐ 
+title: NvChad ᲜᲐᲕᲘᲒᲐᲪᲘᲐ 
 ---
 
 

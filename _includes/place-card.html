@@ -1,0 +1,9 @@
+{%- assign p = include.p -%}
+<a class="card place" href="{{ p.url | relative_url }}">
+  {%- if p.photo %}
+  <img src="{{ p.photo | relative_url }}" alt="{{ p.title }}" loading="lazy">
+  {%- else %}
+  <span class="place__ph" aria-hidden="true">{{ p.title | slice: 0 }}</span>
+  {%- endif %}
+  <span class="place__body"><strong>{{ p.title }}</strong><span class="muted">{{ p.description }}</span></span>
+</a>

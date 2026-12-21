@@ -1,6 +1,6 @@
 ---
 layout: post
-title: SSL/TSL
+title: SSL/TLS
 description: სერთიფიკატი გაცნობა, შესავალი
 ---
 

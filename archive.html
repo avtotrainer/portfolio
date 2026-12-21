@@ -1,20 +1,17 @@
 ---
-layout: default
+layout: page
+title: არქივი
+kicker: ბლოგი
 permalink: /archive/
-title: Archive
 ---
-
-<div class="article-list">
-	{% for post in site.posts %}
-	{% unless post.next %}
-	<h3><small>{{ post.date | date: '%B %Y' }}</small></h3>
-	{% else %}
-	{% capture year %}{{ post.date | date: '%Y %b' }}{% endcapture %}
-	{% capture nyear %}{{ post.next.date | date: '%Y %b' }}{% endcapture %}
-	{% if year != nyear %}
-	<h3><small>{{ post.date | date: '%B %Y' }}</small></h3>
-	{% endif %}
-	{% endunless %}
-    <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a><br>
-	{% endfor %}
-</div>
+{%- assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- for y in years %}
+<section class="group">
+  <h2>{{ y.name }}</h2>
+  <ul class="post-list">
+    {%- for post in y.items %}
+    {% include post-row.html post=post %}
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

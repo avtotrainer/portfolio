@@ -29,7 +29,7 @@ cat <<EOL > $FULL_PATH
 ---
 title: "$TITLE"
 date: "$CURRENT_DATE"
-author: "Ваше Имя"
+author: "ავთანდილ ფანგანი"
 tags: []
 ---
 
