@@ -1,16 +1,46 @@
 ---
 layout: default
 ---
-<h2 class="post-headline">{{page.title}}</h2>
-<p class="meta"><small>{{page.date | date: '%B %d, %Y'}}</small></p>
-{% if page.image %}
-  <img src="{{ page.image | relative_url }}" alt="{{ page.title }}">
-{% endif %}
-{{content}}
-
-<!-- Comments only for posts -->
-{% if page.path contains '_posts' %}
-    {% if site.disqus-shortname %}
-        {% include disqus.html %}
-    {% endif %}
-{% endif %}
+{%- assign is_post = false -%}
+{%- if page.collection == 'posts' -%}{%- assign is_post = true -%}{%- endif -%}
+{%- case page.collection -%}
+  {%- when 'posts' -%}{%- assign back_url = '/blog/' -%}{%- assign back_title = 'ბლოგი' -%}
+  {%- when 'projects' -%}{%- assign back_url = '/projects/' -%}{%- assign back_title = 'სკოლები და კლუბები' -%}
+  {%- when 'python' -%}{%- assign back_url = '/python/' -%}{%- assign back_title = 'პითონი' -%}
+  {%- when 'linux' -%}{%- assign back_url = '/linux/' -%}{%- assign back_title = 'ლინუქსი' -%}
+  {%- when 'envi' -%}{%- assign back_url = '/envi/' -%}{%- assign back_title = 'გარემო' -%}
+  {%- else -%}{%- assign back_url = '/articles/' -%}{%- assign back_title = 'სახელმძღვანელოები' -%}
+{%- endcase -%}
+<div class="wrap article-layout">
+  <aside class="article-aside">
+    <a class="back" href="{{ back_url | relative_url }}">← {{ back_title }}</a>
+    <nav class="toc" aria-label="ამ გვერდზე" hidden>
+      <span class="toc__label">ამ გვერდზე</span>
+      <ol></ol>
+    </nav>
+  </aside>
+  <article class="article">
+    <header class="article__head">
+      <div class="meta">
+        {%- assign tag = page.tags | first -%}
+        {%- if tag %}<span class="tag">{{ tag }}</span>{% endif %}
+        {%- if is_post %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y·%m·%d' }}</time>{% endif %}
+        <span>{{ site.author }}</span>
+      </div>
+      <h1>{{ page.title }}</h1>
+      {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+    </header>
+    {%- if page.image and page.image != '/assets/images/og.jpg' %}
+    <img class="article__cover" src="{{ page.image | relative_url }}" alt="">
+    {%- endif %}
+    <div class="prose">
+      {{ content }}
+    </div>
+    {%- if is_post and page.previous or is_post and page.next %}
+    <nav class="pager" aria-label="სხვა ჩანაწერები">
+      {%- if page.previous %}<a class="card" href="{{ page.previous.url | relative_url }}"><span class="muted">← წინა</span><strong>{{ page.previous.title }}</strong></a>{% else %}<span></span>{% endif %}
+      {%- if page.next %}<a class="card pager__next" href="{{ page.next.url | relative_url }}"><span class="muted">შემდეგი →</span><strong>{{ page.next.title }}</strong></a>{% endif %}
+    </nav>
+    {%- endif %}
+  </article>
+</div>

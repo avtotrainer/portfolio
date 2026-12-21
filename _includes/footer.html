@@ -1,0 +1,19 @@
+<footer class="site-footer" id="contact">
+  <div class="wrap site-footer__in">
+    <div class="site-footer__contact">
+      <strong>გაქვთ კითხვა ან გინდათ ტრენინგი?</strong>
+      {%- if site.email %}
+      <a class="site-footer__mail" href="mailto:{{ site.email | encode_email }}">{{ site.email }}</a>
+      {%- else %}
+      <span>მომწერეთ სოციალურ ქსელში.</span>
+      {%- endif %}
+    </div>
+    <div class="social">
+      {%- if site.email %}<a href="mailto:{{ site.email | encode_email }}" aria-label="ელფოსტა">{% include icon.html name="mail" %}</a>{% endif %}
+      {%- if site.github %}<a href="https://github.com/{{ site.github }}" aria-label="GitHub — {{ site.github }}">{% include icon.html name="github" %}</a>{% endif %}
+      {%- if site.facebook %}<a href="https://www.facebook.com/{{ site.facebook }}" aria-label="Facebook">{% include icon.html name="facebook" %}</a>{% endif %}
+      {%- if site.linkedin %}<a href="https://www.linkedin.com/in/{{ site.linkedin }}" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
+    </div>
+    <p class="site-footer__copy">© {{ site.time | date: '%Y' }} {{ site.author }} · აწყობილია Jekyll-ით, ჰოსტინგი — GitHub Pages · <a href="{{ '/archive/' | relative_url }}">არქივი</a></p>
+  </div>
+</footer>

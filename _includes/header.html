@@ -1,0 +1,20 @@
+<a class="skip" href="#content">გადასვლა შინაარსზე</a>
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand__mark" aria-hidden="true">აფ</span>
+      <span class="brand__text"><strong>{{ site.title }}</strong><span>pf.din.ge</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="მენიუ">{% include icon.html name="menu" %}</button>
+    <nav id="site-nav" class="site-nav" aria-label="მთავარი მენიუ">
+      {%- assign current = page.url | split: '/' | slice: 1 | first | default: '' -%}
+      {%- assign group = current -%}
+      {%- if current == 'python' or current == 'linux' or current == 'envi' -%}{%- assign group = 'articles' -%}{%- endif -%}
+      {%- if current == 'archive' -%}{%- assign group = 'blog' -%}{%- endif -%}
+      {%- for link in site.navigation -%}
+        {%- assign seg = link.url | split: '/' | slice: 1 | first | default: '' -%}
+        <a href="{{ link.url | relative_url }}"{% if seg == group %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {%- endfor -%}
+    </nav>
+  </div>
+</header>

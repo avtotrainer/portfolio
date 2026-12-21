@@ -1,0 +1,9 @@
+{%- assign p = include.post -%}
+{%- assign tag = p.tags | first | default: p.category -%}
+<li>
+  <a class="post-row" href="{{ p.url | relative_url }}">
+    <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%Y·%m·%d' }}</time>
+    <strong>{{ p.title }}</strong>
+    {%- if tag %}<span class="tag">{{ tag }}</span>{% endif %}
+  </a>
+</li>

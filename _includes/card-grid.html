@@ -1,0 +1,8 @@
+<div class="guides">
+  {%- for doc in include.docs %}
+  <a class="card guide" href="{% if doc.redirect %}{{ doc.redirect }}{% else %}{{ doc.url | relative_url }}{% endif %}">
+    <strong>{{ doc.title }}</strong>
+    {%- if doc.description %}<span class="muted">{{ doc.description }}</span>{% endif %}
+  </a>
+  {%- endfor %}
+</div>

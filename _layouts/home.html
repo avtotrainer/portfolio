@@ -1,0 +1,115 @@
+---
+layout: default
+---
+{%- assign guides = site.articles.size | plus: site.python.size | plus: site.linux.size | plus: site.envi.size -%}
+{%- assign schools = site.projects | where: "kind", "school" -%}
+{%- assign clubs = site.projects | where: "kind", "club" -%}
+<section class="hero grid-paper">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <span class="kicker">{{ site.tagline }}</span>
+      <h1>ვასწავლი, როგორ ააწყოთ საიტი, გამართოთ გარემო და გაიგოთ ქსელი</h1>
+      <p class="lead">მარტივი, უფასო ხელსაწყოებით — Markdown, Jekyll, GitHub და Linux. აქ ვინახავ ყველაფერს, რასაც მასწავლებლად და ტრენერად მუშაობისას ვწერ.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="{{ '/articles/' | relative_url }}">სწავლის დაწყება {% include icon.html name="arrow" %}</a>
+        <a class="btn btn--ghost" href="#contact">დამიკავშირდით</a>
+      </div>
+      <dl class="facts">
+        <div><dt>ბლოგ-ჩანაწერი</dt><dd>{{ site.posts.size }}</dd></div>
+        <div><dt>სახელმძღვანელო</dt><dd>{{ guides }}</dd></div>
+        {%- if schools.size > 0 %}
+        <div><dt>სკოლა და კლუბი</dt><dd>{{ schools.size }} + {{ clubs.size }}</dd></div>
+        {%- endif %}
+      </dl>
+    </div>
+    <figure class="hero__photo">
+      <picture>
+        <source srcset="{{ '/assets/images/profile.webp' | relative_url }}" type="image/webp">
+        <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="ავთანდილ ფანგანი საკლასო ოთახში, ლეპტოპთან" width="960" height="967">
+      </picture>
+      <div class="term" aria-hidden="true">
+        <div class="term__dots"><i></i><i></i><i></i></div>
+        <div><span>~/pf.din.ge</span> $ git push</div>
+        <div class="term__dim">→ GitHub Pages · HTTPS ✓</div>
+        <div class="term__dim">→ ხარჯი: 30 ₾ / წელი</div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section__head">
+    <div><span class="kicker">რას ვასწავლი</span><h2>ხუთი მიმართულება</h2></div>
+    <a class="more" href="{{ '/articles/' | relative_url }}">ყველა სახელმძღვანელო →</a>
+  </div>
+  <div class="topics">
+    {%- for t in site.data.home.topics %}
+    <article class="card topic">
+      <span class="topic__glyph" aria-hidden="true">{{ t.glyph | escape }}</span>
+      <h3>{{ t.title }}</h3>
+      <ul class="chips">
+        {%- for l in t.links %}<li><a href="{{ l.url | relative_url }}">{{ l.title }}</a></li>{% endfor -%}
+      </ul>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="wrap section" id="path">
+  <div class="card path">
+    <span class="kicker kicker--warm">სასწავლო გზა</span>
+    <h2>საკუთარი საიტი — ოთხ ნაბიჯში</h2>
+    <p class="muted">ზუსტად ისე, როგორც ეს საიტია აწყობილი. თითოეული ნაბიჯი ცალკე ჩანაწერია.</p>
+    <ol class="steps">
+      {%- for s in site.data.home.steps %}
+      <li>
+        <span class="steps__n">{{ s.n }}</span>
+        <strong>{{ s.title }}</strong>
+        <span class="muted">{{ s.text }}</span>
+        <a href="{{ s.link.url | relative_url }}">{{ s.link.title }} →</a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="wrap section split">
+  <div class="split__aside">
+    <span class="kicker">ბლოგი</span>
+    <h2>ბოლო ჩანაწერები</h2>
+    <p class="muted">მოკლე ჩანიშვნები ყოველდღიური მუშაობიდან: ბრძანებები, კონფიგურაციები, აღმოჩენები.</p>
+    <a class="more" href="{{ '/blog/' | relative_url }}">ყველა ჩანაწერი →</a>
+  </div>
+  <ul class="post-list">
+    {%- for post in site.posts limit: 5 %}
+    {% include post-row.html post=post %}
+    {%- endfor %}
+  </ul>
+</section>
+
+{%- if site.projects.size > 0 %}
+<section class="wrap section">
+  <div class="section__head">
+    <div><span class="kicker">სკოლები და კლუბები</span><h2>სადაც ვასწავლი</h2></div>
+    <a class="more" href="{{ '/projects/' | relative_url }}">ყველა →</a>
+  </div>
+  <div class="places">
+    {%- for p in schools limit: 3 %}{% include place-card.html p=p %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
+
+<section class="dark-band">
+  <div class="wrap dark-band__in">
+    <div>
+      <span class="kicker kicker--light">ეს საიტიც გაკვეთილია</span>
+      <h2>შეუზღუდავი საიტები — წელიწადში 30 ლარად</h2>
+      <p>კონტენტი Markdown ფაილებშია, Jekyll აგენერირებს HTML-ს, GitHub Pages ჰოსტავს უფასოდ და HTTPS-ით, din.ge-ს ქვედომენების რაოდენობა კი შეუზღუდავია. ერთადერთი ხარჯი .ge დომენია.</p>
+      <a href="{{ '/about/' | relative_url }}">როგორ ავაწყე ეს საიტი →</a>
+    </div>
+    <div class="pipeline" aria-label="Markdown, შემდეგ Jekyll, შემდეგ GitHub Pages, შემდეგ pf.din.ge">
+      <span>.md</span><b aria-hidden="true">→</b><span>Jekyll</span><b aria-hidden="true">→</b><span>GitHub Pages</span><b aria-hidden="true">→</b><span class="pipeline__end">pf.din.ge</span>
+    </div>
+  </div>
+</section>
+

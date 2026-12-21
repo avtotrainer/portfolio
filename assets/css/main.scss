@@ -1,34 +1,269 @@
 ---
-# Only the main Sass file needs front matter (the dashes are enough)
+# Jekyll ამ ფაილს CSS-ად აქცევს
 ---
-
-
 @charset "utf-8";
 
-// Width of the content area
-$content-width:    800px;
-$on-phone:         450px;
-$on-palm:          660px;
-$on-laptop:        1000px;
-
-@mixin media-query($device) {
-    @media screen and (max-width: $device) {
-        @content;
-    }
+/* ფერები — „საკლასო რვეული“ */
+:root {
+  --bg: #F6F3EA;
+  --paper: #FFFDF8;
+  --ink: #1B2428;
+  --ink-2: #3D474B;
+  --muted: #5A6468;
+  --line: #E2DCCB;
+  --line-2: #DDD6C4;
+  --chip: #ECE6D6;
+  --accent: #0E6E66;
+  --accent-hover: #0A4F49;
+  --accent-soft: #DCEBE6;
+  --warm: #B4530F;
+  --code-bg: #1B2428;
+  --code-ink: #E8EEEC;
+  --grid: #E9E3D3;
+  --radius: 20px;
+  --serif: 'Noto Serif Georgian', Georgia, serif;
+  --sans: 'Noto Sans Georgian', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151B1E;
+    --paper: #1C2428;
+    --ink: #E8EEEC;
+    --ink-2: #C4CECB;
+    --muted: #9AA7A4;
+    --line: #2C373B;
+    --line-2: #34414A;
+    --chip: #263035;
+    --accent: #7FD1C3;
+    --accent-hover: #A8E3D8;
+    --accent-soft: #1F3A37;
+    --warm: #F0A35E;
+    --code-bg: #0F1416;
+    --grid: #1C2427;
+  }
 }
 
-// Import partials from `sass_dir` (defaults to `_sass`)
-// Do not make any changes to this file. Go to /_sass and find the appropriate SCSS file and make changes there.
+/* საფუძველი */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--sans); font-size: 18px; line-height: 1.75;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-hover); text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.25; margin: 0; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-inline: 32px; }
+@media (max-width: 640px) { .wrap { padding-inline: 20px; } body { font-size: 17px; } }
+.muted { color: var(--muted); }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 16px; top: 16px; z-index: 10; background: var(--paper); padding: 8px 16px; }
+.kicker { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.kicker--warm { color: var(--warm); }
+.kicker--light { color: #7FD1C3; }
+.lead { font-size: 20px; color: var(--ink-2); margin: 0; }
+.more { font-weight: 600; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+a.card { color: var(--ink); text-decoration: none; transition: border-color .15s, transform .15s; }
+a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) { a.card:hover { transform: none; } }
+.tag { font-size: 13px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 3px 12px; border-radius: 999px; white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px; border-radius: 12px; font-weight: 600; text-decoration: none !important; }
+.btn--primary { background: var(--accent); color: var(--paper); }
+.btn--primary:hover { background: var(--accent-hover); color: var(--paper); }
+.btn--ghost { border: 1.5px solid var(--ink); color: var(--ink); }
+.btn--ghost:hover { background: var(--ink); color: var(--bg); }
+.grid-paper {
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
 
-// JN: For now, split @import to anable conditional import of CSS. Also. @import may be deprecated soon so plan
-// for this change
+/* სათაური და მენიუ */
+.site-header { border-bottom: 1px solid var(--line); background: var(--bg); position: relative; z-index: 5; }
+.site-header__in { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; justify-content: space-between; padding-block: 16px; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none !important; }
+.brand:hover { color: var(--ink); }
+.brand__mark { width: 44px; height: 44px; border-radius: 12px; background: var(--accent); color: var(--paper); display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-weight: 600; font-size: 16px; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.25; }
+.brand__text strong { font-family: var(--serif); font-size: 18px; }
+.brand__text span { font-size: 13px; color: var(--muted); }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px; font-size: 15px; font-weight: 500; }
+.site-nav a { padding: 10px 14px; border-radius: 10px; color: var(--ink); text-decoration: none; }
+.site-nav a:hover { background: var(--chip); color: var(--ink); }
+.site-nav a[aria-current="page"] { background: var(--chip); }
+.nav-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line-2); border-radius: 12px; background: transparent; color: var(--ink); cursor: pointer; align-items: center; justify-content: center; }
+@media (max-width: 860px) {
+  .nav-toggle { display: inline-flex; }
+  .site-nav { display: none; flex-basis: 100%; flex-direction: column; padding-bottom: 8px; }
+  .site-nav.is-open { display: flex; }
+  .site-nav a { padding: 12px 14px; }
+}
 
-@import 'variables';
-@import 'google-fonts';
-@import 'footer-social';
-@import 'projects';
-@import 'profile';
-@import 'footer';
-@import 'style';
-@import 'syntax-highlighting';
-@import 'burger'
+/* მთავარი: hero */
+.hero { border-bottom: 1px solid var(--line); }
+.hero__in { display: flex; flex-wrap: wrap; gap: 64px; align-items: center; padding-block: 88px 96px; }
+.hero__text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.hero h1 { font-size: clamp(34px, 4.6vw, 52px); font-weight: 800; line-height: 1.15; letter-spacing: -.01em; }
+.hero .lead { max-width: 560px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.facts { display: flex; flex-wrap: wrap; gap: 32px; margin: 20px 0 0; padding-top: 24px; border-top: 1px solid var(--line-2); }
+.facts div { display: flex; flex-direction: column-reverse; }
+.facts dt { font-size: 14px; color: var(--muted); }
+.facts dd { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 32px; line-height: 1.1; }
+.hero__photo { flex: 1 1 360px; min-width: 0; max-width: 480px; margin: 0 auto; position: relative; }
+.hero__photo img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 28px; border: 8px solid var(--paper); box-shadow: 0 24px 48px -24px rgba(27,36,40,.35); }
+.term { position: absolute; left: -28px; bottom: -28px; background: #1B2428; color: #E8EEEC; border-radius: 16px; padding: 16px 20px; font-family: var(--mono); font-size: 13px; line-height: 1.75; box-shadow: 0 16px 32px -16px rgba(0,0,0,.5); }
+.term span { color: #7FD1C3; }
+.term__dim { color: #A9B5B2; }
+.term__dots { display: flex; gap: 6px; margin-bottom: 8px; }
+.term__dots i { width: 10px; height: 10px; border-radius: 50%; background: #E8735A; }
+.term__dots i:nth-child(2) { background: #E5B94C; }
+.term__dots i:nth-child(3) { background: #6CC08B; }
+@media (max-width: 640px) {
+  .hero__in { padding-block: 48px 64px; gap: 48px; }
+  .term { left: 12px; bottom: -24px; font-size: 12px; }
+}
+
+/* სექციები */
+.section { padding-block: 56px; }
+.hero + .section { padding-top: 96px; }
+.section__head { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between; margin-bottom: 36px; }
+.section h2, .split h2 { font-size: clamp(28px, 3vw, 38px); margin-top: 8px; }
+.topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+.topic { padding: 28px 24px; display: flex; flex-direction: column; gap: 14px; }
+.topic h3 { font-size: 21px; }
+.topic__glyph { width: 48px; height: 48px; border-radius: 14px; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-weight: 600; font-size: 17px; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips a { display: inline-block; font-size: 14px; line-height: 1.4; padding: 6px 12px; border-radius: 999px; background: var(--chip); color: var(--ink); text-decoration: none; }
+.chips a:hover { background: var(--accent-soft); color: var(--accent); }
+.path { padding: clamp(28px, 4vw, 48px); }
+.path h2 { margin-bottom: 8px; }
+.path > .muted { margin: 0 0 36px; max-width: 640px; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.steps li { display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 3px solid var(--accent); font-size: 16px; line-height: 1.6; }
+.steps strong { font-size: 19px; line-height: 1.35; }
+.steps a { font-weight: 600; margin-top: 4px; }
+.steps__n { font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--accent); }
+.split { display: flex; flex-wrap: wrap; gap: 48px; }
+.split__aside { flex: 1 1 300px; min-width: 0; }
+.split__aside p { margin: 16px 0 20px; }
+.split .post-list { flex: 2 1 560px; }
+
+/* ჩანაწერების სია */
+.post-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); min-width: 0; }
+.post-list li { border-bottom: 1px solid var(--line); }
+.post-row { display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: baseline; padding: 18px 4px; color: var(--ink); text-decoration: none !important; }
+.post-row:hover strong { color: var(--accent); }
+.post-row time { font-family: var(--mono); font-size: 13px; color: var(--muted); width: 96px; }
+.post-row strong { flex: 1 1 260px; font-size: 19px; font-weight: 600; }
+
+/* სკოლები, სახელმძღვანელოები */
+.places { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.place { overflow: hidden; display: flex; flex-direction: column; }
+.place img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.place__ph { width: 100%; height: 120px; }
+.place__ph { display: flex; align-items: center; justify-content: center; background: var(--accent-soft); color: var(--accent); font-family: var(--serif); font-size: 44px; font-weight: 700; }
+.place__body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 6px; }
+.place__body strong { font-family: var(--serif); font-size: 21px; }
+.place__body .muted { font-size: 15px; }
+.guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.guide { padding: 20px 24px; display: flex; flex-direction: column; gap: 4px; }
+.guide strong { font-size: 18px; }
+.guide .muted { font-size: 15px; line-height: 1.55; }
+.group + .group { margin-top: 56px; }
+.group > h2 { font-size: 26px; margin-bottom: 20px; }
+
+/* მუქი ზოლი */
+.dark-band { background: #1B2428; color: #E8EEEC; margin-top: 56px; }
+.dark-band__in { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding-block: 80px; }
+.dark-band__in > div { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.dark-band h2 { color: #fff; font-size: clamp(28px, 3vw, 36px); }
+.dark-band p { margin: 0; color: #B9C4C1; }
+.dark-band a { color: #7FD1C3; font-weight: 600; }
+.pipeline { flex-direction: row !important; flex-wrap: wrap; align-items: center; gap: 10px !important; font-family: var(--mono); font-size: 15px; }
+.pipeline span { padding: 14px 18px; border: 1px solid #3A474C; border-radius: 12px; }
+.pipeline b { color: #7FD1C3; font-weight: 400; }
+.pipeline .pipeline__end { background: #7FD1C3; color: #1B2428; border-color: #7FD1C3; font-weight: 600; }
+
+/* ფუტერი */
+.site-footer__in { display: flex; flex-wrap: wrap; gap: 24px 32px; justify-content: space-between; align-items: flex-start; padding-block: 56px 40px; }
+.site-footer__contact { display: flex; flex-direction: column; gap: 6px; }
+.site-footer__contact strong { font-family: var(--serif); font-size: 22px; }
+.site-footer__mail { font-size: 18px; font-weight: 600; }
+.social { display: flex; gap: 12px; }
+.social a { width: 48px; height: 48px; border-radius: 12px; border: 1px solid var(--line-2); display: flex; align-items: center; justify-content: center; color: var(--ink); }
+.social a:hover { border-color: var(--accent); color: var(--accent); }
+.site-footer__copy { flex-basis: 100%; margin: 8px 0 0; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+
+/* შიდა გვერდები */
+.page { padding-block: 56px 96px; }
+.page-head { display: flex; flex-direction: column; gap: 12px; margin-bottom: 40px; max-width: 760px; }
+.page-head h1 { font-size: clamp(34px, 4.4vw, 52px); font-weight: 800; }
+.pagination { display: flex; flex-wrap: wrap; gap: 8px; margin: 32px 0; }
+.pagination a, .pagination span { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line); }
+.pagination span[aria-current] { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+
+/* სტატია */
+.article-layout { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; padding-block: 56px 96px; }
+.article-aside { flex: 1 1 220px; max-width: 260px; min-width: 0; position: sticky; top: 24px; display: flex; flex-direction: column; gap: 24px; font-size: 15px; line-height: 1.5; }
+.back { font-weight: 600; }
+.toc__label { display: block; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.toc a { display: block; color: var(--ink-2); padding-left: 14px; border-left: 2px solid transparent; }
+.toc a.is-active { color: var(--accent); font-weight: 600; border-left-color: var(--accent); }
+.article { flex: 999 1 560px; min-width: 0; max-width: 740px; }
+.article__head { margin-bottom: 32px; }
+.meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 14px; color: var(--muted); }
+.meta time { font-family: var(--mono); }
+.article h1 { font-size: clamp(32px, 4.4vw, 50px); font-weight: 800; line-height: 1.18; margin: 16px 0; }
+.article__cover { border-radius: var(--radius); margin-bottom: 32px; }
+@media (max-width: 860px) {
+  .article-aside { position: static; max-width: none; flex-basis: 100%; }
+  .toc { display: none; }
+  .article-layout { gap: 24px; padding-top: 32px; }
+}
+
+/* სტატიის ტექსტი */
+.prose { overflow-wrap: anywhere; }
+.prose > * + * { margin-top: 1.1em; }
+.prose p, .prose ul, .prose ol, .prose blockquote, .prose table, .prose pre { margin-bottom: 0; }
+.prose h2 { font-size: clamp(24px, 5vw, 30px); margin-top: 1.8em; scroll-margin-top: 24px; }
+.prose h3 { font-size: clamp(20px, 4vw, 23px); margin-top: 1.5em; scroll-margin-top: 24px; }
+.prose h4 { font-size: 19px; margin-top: 1.3em; }
+.prose ul, .prose ol { padding-left: 1.4em; }
+.prose li + li { margin-top: .35em; }
+.prose img { border-radius: 14px; }
+.prose hr { border: 0; border-top: 1px solid var(--line); margin: 2.2em 0; }
+.prose blockquote { margin-left: 0; margin-right: 0; padding: 16px 20px; border-radius: 14px; background: var(--accent-soft); color: var(--ink); }
+.prose blockquote > :first-child { margin-top: 0; }
+.prose table { border-collapse: collapse; display: block; overflow-x: auto; font-size: 16px; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; }
+.prose th { background: var(--chip); }
+.prose :not(pre) > code { font-family: var(--mono); font-size: .85em; background: var(--chip); padding: 2px 7px; border-radius: 6px; }
+
+/* კოდის ბლოკები */
+.prose div.highlighter-rouge, .prose figure.highlight { position: relative; margin-left: 0; margin-right: 0; }
+.prose pre { background: var(--code-bg); color: var(--code-ink); border-radius: 14px; padding: 18px 20px; overflow-x: auto; font-family: var(--mono); font-size: 15px; line-height: 1.7; }
+.prose pre code { font-family: inherit; background: none; padding: 0; }
+.copy-btn { position: absolute; top: 8px; right: 8px; min-height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid #3A474C; background: #26323A; color: #E8EEEC; font: 13px var(--sans); cursor: pointer; opacity: .85; }
+.copy-btn:hover, .copy-btn:focus-visible { opacity: 1; }
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cs { color: #7F8C89; font-style: italic; }
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .nt { color: #F0A35E; }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sd, .highlight .se, .highlight .sh, .highlight .si, .highlight .sx, .highlight .sr { color: #E5B94C; }
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: #C8A4F5; }
+.highlight .nf, .highlight .nx, .highlight .na, .highlight .nb, .highlight .bp { color: #7FD1C3; }
+.highlight .nv, .highlight .vi, .highlight .vg { color: #9FC6F0; }
+.highlight .o, .highlight .ow, .highlight .p { color: #C4CECB; }
+.highlight .gp { color: #7FD1C3; }
+.highlight .gd { color: #F28B82; } .highlight .gi { color: #8FD694; }
+
+/* წინა / შემდეგი */
+.pager { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+.pager a { padding: 20px; display: flex; flex-direction: column; gap: 4px; }
+.pager .muted { font-size: 13px; }
+.pager strong { font-size: 17px; }
+.pager__next { text-align: right; }

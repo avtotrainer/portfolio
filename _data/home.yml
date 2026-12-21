@@ -1,0 +1,57 @@
+# მთავარი გვერდის მონაცემები — ბმულების შეცვლა აქ შეიძლება
+
+topics:
+  - glyph: "</>"
+    title: ვებ-საიტები
+    links:
+      - { title: Jekyll, url: /articles/jekyll/ }
+      - { title: SASS, url: /blog/2024/sass/ }
+      - { title: CSS, url: /blog/2024/ecss/ }
+      - { title: Google შრიფტები, url: /articles/google-fonts/ }
+      - { title: ცვლადი შრიფტები, url: /articles/variable-fonts/ }
+  - glyph: "$_"
+    title: Linux და გარემო
+    links:
+      - { title: Manjaro i3, url: /articles/i3/ }
+      - { title: Linux-ები, url: /linux/intro/ }
+      - { title: NvChad, url: /blog/2024/nvchad/ }
+      - { title: NvimTree, url: /articles/nvimtree/ }
+      - { title: SZH, url: /articles/szh/ }
+  - glyph: "⇄"
+    title: ქსელები
+    links:
+      - { title: TCP/IP, url: /blog/2024/tcp-ip/ }
+      - { title: dig, url: /blog/2024/dig/ }
+      - { title: nmap, url: /blog/2024/nmap/ }
+      - { title: SSH, url: /blog/2025/ssh/ }
+      - { title: SSL/TLS, url: /articles/ssltcl/ }
+  - glyph: "py"
+    title: პითონი
+    links:
+      - { title: ვირტუალური გარემო, url: /python/venv/ }
+      - { title: pip, url: /python/pip/ }
+  - glyph: "git"
+    title: Git და GitHub
+    links:
+      - { title: add · commit · push, url: /blog/2024/add-comit-push/ }
+      - { title: git pull, url: /blog/2024/gitpull/ }
+      - { title: ჰოსტინგი, url: /blog/2024/github_hosting/ }
+      - { title: HTTPS, url: /blog/2024/ghub_https/ }
+
+steps:
+  - n: "01"
+    title: წერე Markdown-ში
+    text: ტექსტი უბრალო ფაილშია — არც HTML, არც მონაცემთა ბაზა.
+    link: { title: OnLine Edit, url: /blog/2024/posts_online_edit/ }
+  - n: "02"
+    title: ააწყე Jekyll-ით
+    text: გაუშვი ლოკალურად და ნახე შედეგი ბრაუზერში.
+    link: { title: ლოკალური Jekyll, url: /blog/2024/local-jekyll/ }
+  - n: "03"
+    title: გამოაქვეყნე GitHub-ზე
+    text: GitHub Pages სტატიკურ საიტს უფასოდ ჰოსტავს.
+    link: { title: Hosting, url: /blog/2024/github_hosting/ }
+  - n: "04"
+    title: მიაბი დომენი და HTTPS
+    text: საკუთარი ქვედომენი და სერტიფიკატი — ავტომატურად.
+    link: { title: GitHub და HTTPS, url: /blog/2024/ghub_https/ }

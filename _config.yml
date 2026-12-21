@@ -1,65 +1,87 @@
-### your site title here
+### საიტის ძირითადი მონაცემები
 
-title: ᲐᲕᲗᲐᲜᲓᲘᲚ ᲤᲐᲜᲒᲐᲜᲘ
-description: კომპიუტერული  მეცნიერებების მასწავლებელი, ტრენერი
+title: ავთანდილ ფანგანი
+tagline: კომპიუტერული მეცნიერებების მასწავლებელი, ტრენერი
+description: ვასწავლი, როგორ ააწყოთ საიტი, გამართოთ გარემო და გაიგოთ ქსელი — Markdown, Jekyll, GitHub და Linux.
+author: ავთანდილ ფანგანი
+lang: ka
+locale: ka_GE
 
-baseurl: ""#name of GitHub repository
-url: "" #custom url to be used instead of GitHub repository
-email: #
+url: "https://pf.din.ge"
+baseurl: ""
 
-# Pagination
-paginate: 4
+# საკონტაქტო ელფოსტა — შეავსეთ და ბოლოში გამოჩნდება
+email:
+
+# სოციალური ბმულები (ცარიელი ნიშნავს, რომ არ გამოჩნდება)
+github: "avtotrainer"
+facebook: "aphangani"
+linkedin:
+
+# გაზიარების სურათი (Facebook, Messenger, ...)
+logo: /assets/images/profile.jpg
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og.jpg
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: python
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: linux
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: envi
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: post
+
+# ბლოგი
+paginate: 10
 permalink: /blog/:year/:title/
 paginate_path: /blog/page:num/
 
-# Social media links in footer
-# twitter: "#"
-# linkedin: "#"
-# stackoverflow: "#"
-github: "avtotrainer"
-# researchgate: "#"
-# orcid: "#"
-# quora: "#"
-# instagram: "#"
-facebook: "/aphangani"
-
-
+# მთავარი მენიუ
 navigation:
-  - title: ᲛᲗᲐᲕᲐᲠᲘ
+  - title: მთავარი
     url: /
-  - title: ᲡᲢᲐᲢᲘᲔᲑᲘ
-    url: /articles
-  - title: ᲑᲚᲝᲒᲘ
-    url: /blog
-  - title: ᲞᲘᲗᲝᲜᲘ
-    url: /python
-  - title: ლინუქსი
-    url: /linux
-  - title: ᲒᲐᲠᲔᲛᲝᲜᲘ
-    url: /envi
-  - title: ᲐᲠᲥᲘᲕᲘ
-    url: /archive
-  
+  - title: სახელმძღვანელოები
+    url: /articles/
+  - title: ბლოგი
+    url: /blog/
+  - title: სკოლები და კლუბები
+    url: /projects/
+  - title: ეს საიტი
+    url: /about/
+
+# Google Analytics (ცარიელი = გამორთულია)
+analytics:
 
 # Markdown
 highlighter: rouge
 markdown: kramdown
 
-# Tracker
-analytics:
-
-# optimization -> compress.html
-compress_html:
-  clippings: [html,div, p, ul, td, h1, h2, h3, h4,link, meta, footer, nav, img, header, hr, br, head, style, li, ul, ol, time, main, script, title]
-  comments: ["<!-- ", " -->"]
-  endings: [all]
-  ignore:
-    envs: [local]
-  blanklines: false
-  profile: false
-  startings: []
-
-#collection
+# კოლექციები
 collections:
   projects:
     output: true
@@ -71,7 +93,6 @@ collections:
       - club_ruispiri.md
       - club_matani.md
       - club_sakobiano.md
-
   articles:
     output: true
     permalink: /articles/:name/
@@ -86,15 +107,16 @@ collections:
     permalink: /envi/:name/
     order:
       - this_site.md
-      - szh.md  
+      - szh.md
+      - xev.md
   linux:
     output: true
     permalink: /linux/:name/
     order:
-      - this_site.md
-      - szh.md  
+      - intro.md
+      - szh.md
+
 sass:
-  sass_dir: /assets/css/_sass
   style: compressed
 
 include:
@@ -102,7 +124,15 @@ include:
 
 exclude:
   - README.md
-  - LICENSE.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - nz.zip
+  - gitu
+  - npost
+  - vendor
+  - .github
+  - assets/images/profile.png
 
 plugins:
   - jekyll-seo-tag

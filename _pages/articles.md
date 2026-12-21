@@ -1,45 +1,12 @@
 ---
-title:
-layout: default
+layout: page
+title: სახელმძღვანელოები
+kicker: სწავლა
+lead: სტატიები და ინსტრუქციები თემების მიხედვით.
 permalink: /articles/
-published: true
 ---
 
-
-<div class="ProjectContainer">
-
-	<div class="gallery">
-
-
-  {% for article in site.articles %}
-
-  {% if article.redirect %}
-  <div class="projectTile">
-          <a href="{{ article.redirect }}" target="_blank">
-          <span>
-              <h2>{{ article.title }}</h2>
-              <br/>
-              <p>{{ article.description }}</p>
-          </span>
-          </a>
-  </div>
-
-  {% else %}
-
-  <div class="projectTile">
-          <a href="{{ article.url | prepend: site.baseurl | prepend: site.url }}">
-          <span>
-              <h2>{{ article.title }}</h2>
-              <br/>
-              <p>{{ article.description }}</p>
-          </span>
-          </a>
-  </div>
-
-  {% endif %}
-
-  {% endfor %}
-
-	</div>
-
-</div>
+<section class="group"><h2>სტატიები</h2>{% include card-grid.html docs=site.articles %}</section>
+<section class="group"><h2>პითონი</h2>{% include card-grid.html docs=site.python %}</section>
+<section class="group"><h2>ლინუქსი</h2>{% include card-grid.html docs=site.linux %}</section>
+<section class="group"><h2>გარემო</h2>{% include card-grid.html docs=site.envi %}</section>

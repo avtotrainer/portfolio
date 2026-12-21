@@ -1,45 +1,10 @@
 ---
-title:
-layout: default
+layout: page
+title: სკოლები და კლუბები
+kicker: სადაც ვასწავლი
 permalink: /projects/
-published: true
 ---
-
-
-<div class="ProjectContainer">
-
-	<div class="gallery">
-
-
-  {% for project in site.projects %}
-
-  {% if project.redirect %}
-  <div class="projectTile">
-          <a href="{{ project.redirect }}" target="_blank">
-          <span>
-              <h2>{{ project.title }}</h2>
-              <br/>
-              <p>{{ project.description }}</p>
-          </span>
-          </a>
-  </div>
-
-  {% else %}
-
-  <div class="projectTile">
-          <a href="{{ project.url | prepend: site.baseurl | prepend: site.url }}">
-          <span>
-              <h2>{{ project.title }}</h2>
-              <br/>
-              <p>{{ project.description }}</p>
-          </span>
-          </a>
-  </div>
-
-  {% endif %}
-
-  {% endfor %}
-
-	</div>
-
-</div>
+{%- assign schools = site.projects | where: "kind", "school" -%}
+{%- assign clubs = site.projects | where: "kind", "club" -%}
+<section class="group"><h2>სკოლები</h2><div class="places">{% for p in schools %}{% include place-card.html p=p %}{% endfor %}</div></section>
+<section class="group"><h2>კლუბები</h2><div class="places">{% for p in clubs %}{% include place-card.html p=p %}{% endfor %}</div></section>
