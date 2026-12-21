@@ -69,7 +69,7 @@ navigation:
     url: /articles/
   - title: ბლოგი
     url: /blog/
-  - title: სკოლები და კლუბები
+  - title: სკოლები
     url: /projects/
   - title: ეს საიტი
     url: /about/
@@ -89,10 +89,6 @@ collections:
     order:
       - ikaro.md
       - tetri.md
-      - club_ikaro.md
-      - club_ruispiri.md
-      - club_matani.md
-      - club_sakobiano.md
   articles:
     output: true
     permalink: /articles/:name/

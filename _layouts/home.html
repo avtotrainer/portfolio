@@ -3,7 +3,6 @@ layout: default
 ---
 {%- assign guides = site.articles.size | plus: site.python.size | plus: site.linux.size | plus: site.envi.size -%}
 {%- assign schools = site.projects | where: "kind", "school" -%}
-{%- assign clubs = site.projects | where: "kind", "club" -%}
 <section class="hero grid-paper">
   <div class="wrap hero__in">
     <div class="hero__text">
@@ -18,7 +17,7 @@ layout: default
         <div><dt>ბლოგ-ჩანაწერი</dt><dd>{{ site.posts.size }}</dd></div>
         <div><dt>სახელმძღვანელო</dt><dd>{{ guides }}</dd></div>
         {%- if schools.size > 0 %}
-        <div><dt>სკოლა და კლუბი</dt><dd>{{ schools.size }} + {{ clubs.size }}</dd></div>
+        <div><dt>სკოლა</dt><dd>{{ schools.size }}</dd></div>
         {%- endif %}
       </dl>
     </div>
@@ -90,7 +89,7 @@ layout: default
 {%- if site.projects.size > 0 %}
 <section class="wrap section">
   <div class="section__head">
-    <div><span class="kicker">სკოლები და კლუბები</span><h2>სადაც ვასწავლი</h2></div>
+    <div><span class="kicker">სკოლები</span><h2>სადაც ვასწავლი</h2></div>
     <a class="more" href="{{ '/projects/' | relative_url }}">ყველა →</a>
   </div>
   <div class="places">

@@ -5,7 +5,7 @@ layout: default
 {%- if page.collection == 'posts' -%}{%- assign is_post = true -%}{%- endif -%}
 {%- case page.collection -%}
   {%- when 'posts' -%}{%- assign back_url = '/blog/' -%}{%- assign back_title = 'ბლოგი' -%}
-  {%- when 'projects' -%}{%- assign back_url = '/projects/' -%}{%- assign back_title = 'სკოლები და კლუბები' -%}
+  {%- when 'projects' -%}{%- assign back_url = '/projects/' -%}{%- assign back_title = 'სკოლები' -%}
   {%- when 'python' -%}{%- assign back_url = '/python/' -%}{%- assign back_title = 'პითონი' -%}
   {%- when 'linux' -%}{%- assign back_url = '/linux/' -%}{%- assign back_title = 'ლინუქსი' -%}
   {%- when 'envi' -%}{%- assign back_url = '/envi/' -%}{%- assign back_title = 'გარემო' -%}
