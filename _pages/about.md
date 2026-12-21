@@ -6,7 +6,7 @@ lead: სტატიკური საიტი Markdown ფაილები
 permalink: /about/
 ---
 {%- assign howto = "" | split: "" -%}
-{%- assign urls = "/articles/jekyll/,/blog/2024/posts_online_edit/,/blog/2024/local-jekyll/,/blog/2024/github_hosting/,/blog/2024/ghub_https/,/envi/this_site/" | split: "," -%}
+{%- assign urls = "/articles/jekyll/,/blog/2024/posts_online_edit/,/blog/2024/local-jekyll/,/blog/2024/github_hosting/,/blog/2024/ghub_https/,/envi/this-site/" | split: "," -%}
 {%- assign everything = site.documents -%}
 {%- for u in urls -%}{%- assign d = everything | where: "url", u | first -%}{%- if d -%}{%- assign howto = howto | push: d -%}{%- endif -%}{%- endfor -%}
 
