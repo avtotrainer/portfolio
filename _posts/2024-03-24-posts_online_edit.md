@@ -3,6 +3,9 @@ layout: post
 title: OnLine Edit
 tags: [ვებ]
 image: "assets/images/posts/posts_online_edit.webp"
+level: დამწყები
+needs: "GitHub ანგარიში და Jekyll-ის საიტი"
+goal: "პოსტების წერა და რედაქტირება პირდაპირ ბრაუზერიდან"
 ---
 ## პოსტების რედაქტირების ონლაინ რესურსები
 

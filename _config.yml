@@ -65,6 +65,8 @@ paginate_path: /blog/page:num/
 navigation:
   - title: მთავარი
     url: /
+  - title: სწავლა
+    url: /paths/
   - title: სახელმძღვანელოები
     url: /articles/
   - title: ბლოგი

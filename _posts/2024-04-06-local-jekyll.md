@@ -3,6 +3,9 @@ layout: post
 title: Jekyll
 tags: [ვებ]
 image: "assets/images/posts/local-jekyll.webp"
+level: საშუალო
+needs: "Linux (Manjaro/Arch) და ტერმინალი"
+goal: "საიტის ნახვა შენს კომპიუტერზე, გამოქვეყნებამდე"
 ---
 
 საიტის ლოკალში დასაწერად საჭიროა Jekyll-ის ლოკალურად ინსტალაცია.
@@ -46,7 +49,7 @@ echo 'export PATH="$PATH:$GEM_HOME/bin"' >> ~/.zshrc
 source ~/.zshrc
 ```
 
-ესაა სულ, ამის მერე უკვე პროექტის დირექტორიაში:
+ესაა სულ, ამის მერე უკვე პროექტის საქაღალდეში:
 
 ```
 bundle install
@@ -71,3 +74,9 @@ gem "json", "~> 2.5.1"
 bundle install
 bundle exec jekyll serve
 ```
+
+## ᲮᲨᲘᲠᲘ ᲨᲔᲪᲓᲝᲛᲔᲑᲘ
+
+- **`bundle: command not found`** — PATH ჯერ არ განახლებულა. გაუშვი `source ~/.zshrc` ან გახსენი ახალი ტერმინალი.
+- **`cannot load such file -- webrick`** — Ruby 3-ს webrick აღარ მოყვება: `bundle add webrick`.
+- **`Address already in use`** — 4000 პორტი დაკავებულია, ალბათ სხვა ტერმინალში უკვე გაშვებულია Jekyll. გამოიყენე სხვა პორტი: `bundle exec jekyll serve --port 4001`.

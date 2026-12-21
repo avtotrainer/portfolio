@@ -3,11 +3,26 @@ layout: post
 title: NvChad ᲜᲐᲕᲘᲒᲐᲪᲘᲐ 
 tags: [გარემო]
 image: "assets/images/posts/chad-navigation.webp"
+level: გამოცდილი
+needs: "NvChad და Lua-ს საწყისები"
+goal: "საკუთარი კლავიშების მიბმა NvChad-ში"
 ---
 
 
 ### ᲨᲔᲡᲐᲕᲐᲚᲘ
 ამ ფაილში გამოყენებულია `nvchad.mappings` მოდულის ფუნქციები და `vim.keymap.set` ფუნქცია Neovim-ში ცხელი კლავიშების კონფიგურაციისთვის. ქვემოთ აღწერილია ბრძანებები და კლავიშების კომბინაციები, რომლებიც მუშაობენ სხვადასხვა რეჟიმებში, როგორებიცაა ნორმალური (n) და ჩასმის (i) რეჟიმები.
+
+> ეს სტატია მათთვისაა, ვინც NvChad უკვე იცის. თუ ახლა იწყებ, ჯერ წაიკითხე [NvChad — ძირითადი კლავიშები](/blog/2024/nvchad/).
+
+NvChad v2.5-ში საკუთარი კლავიშები იწერება ფაილში `~/.config/nvim/lua/mappings.lua`. ყოველი სტრიქონი ერთნაირად იკითხება:
+
+```lua
+map("n", "<leader>w", "<cmd>w<CR>", { desc = "Save" })
+--   │        │              │                 └ აღწერა, ჩანს სიაში (space + c + h)
+--   │        │              └ რა შესრულდეს
+--   │        └ რომელი კლავიშები (<leader> = Space)
+--   └ რეჟიმი: n — Normal, i — Insert, t — ტერმინალი, v — Visual
+```
 
 ### ᲫᲘᲠᲘᲗᲐᲓᲘ ᲑᲠᲫᲐᲜᲔᲑᲔᲑᲘ
 
@@ -65,6 +80,8 @@ map("n", "<leader>ql", "<cmd>TroubleToggle loclist<CR>", { desc = "Open Location
 map("n", "<leader>qt", "<cmd>TodoTrouble<CR>", { desc = "Open Todo Trouble" })
 ```
 - მართვა Trouble პლაგინით სხვადასხვა დიაგნოსტიკისა და დავალებების სიისთვის.
+
+> **შენიშვნა:** Trouble-ის მე-3 ვერსიაში `TroubleToggle` აღარ არსებობს. მის ნაცვლად იწერება `<cmd>Trouble diagnostics toggle<CR>`, `<cmd>Trouble qflist toggle<CR>` და ა.შ.
 
 ### ᲢᲔᲡᲢᲘᲠᲔᲑᲐ
 

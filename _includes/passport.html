@@ -1,0 +1,10 @@
+{%- if page.level -%}
+{%- assign words = page.content | strip_html | number_of_words -%}
+{%- assign mins = words | divided_by: 150 | plus: 1 -%}
+<dl class="passport card">
+  <div class="passport__item"><dt>დონე</dt><dd><span class="level level--{{ page.level }}">{{ page.level }}</span></dd></div>
+  <div class="passport__item"><dt>დრო</dt><dd>~{{ mins }} წთ</dd></div>
+  {%- if page.needs %}<div class="passport__item passport__item--wide"><dt>დაგჭირდება</dt><dd>{{ page.needs }}</dd></div>{% endif %}
+  {%- if page.goal %}<div class="passport__item passport__item--goal"><dt>შედეგი</dt><dd>{{ page.goal }}</dd></div>{% endif %}
+</dl>
+{%- endif -%}

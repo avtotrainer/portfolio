@@ -419,6 +419,30 @@ b += txt(330, 510, 'state 0x0, keycode 71 (keysym 0xffc2, F5)', 22, '#E8EEEC') +
 scenes['guides/xev'] = svg('env', b, 'xev')
 
 
+# Markdown — ტექსტი მარცხნივ, შედეგი მარჯვნივ
+b = window(90, 90, 470, 450, title='index.md')
+for i, (t, c) in enumerate((('# ჩემი სკოლა', TEAL), ('', INK), ('**მუქი** _დახრილი_', INK), ('', INK), ('- ინფორმატიკა', INK), ('- მათემატიკა', INK), ('', INK), ('[ბმული](https://...)', BLUE))):
+    if t: b += geo(120, 190 + i * 40, t, 24, c, 600 if i == 0 else 400)
+b += arrow(580, 315, 640, 315, INK, 6)
+b += window(660, 90, 450, 450, title='index.html')
+b += geo(690, 200, 'ჩემი სკოლა', 40, INK, 800)
+b += geo(690, 260, '<tspan font-weight="800">მუქი</tspan> <tspan font-style="italic">დახრილი</tspan>', 24, INK, 400)
+b += f'<circle cx="700" cy="312" r="5" fill="{INK}"/><circle cx="700" cy="352" r="5" fill="{INK}"/>'
+b += geo(718, 320, 'ინფორმატიკა', 24, INK, 400) + geo(718, 360, 'მათემატიკა', 24, INK, 400)
+b += geo(690, 420, 'ბმული', 24, TEAL, 600) + f'<rect x="690" y="428" width="74" height="3" fill="{TEAL}"/>'
+scenes['guides/markdown'] = svg('web', b, 'markdown')
+
+# SSH 443 — დაკეტილი 22-ე კარი და ღია 443
+b = f'<rect x="470" y="70" width="260" height="500" rx="16" fill="#26323A"/>' + txt(600, 115, 'firewall', 22, MUTED, 700, 'middle')
+b += f'<rect x="510" y="170" width="180" height="120" rx="12" fill="{CORAL}"/>' + txt(600, 245, ':22', 40, PAPER, 700, 'middle')
+b += f'<rect x="510" y="350" width="180" height="120" rx="12" fill="none" stroke="{MINT}" stroke-width="4" stroke-dasharray="12 10"/>' + txt(600, 400, ':443', 40, MINT, 700, 'middle')
+b += f'<rect x="80" y="230" width="260" height="170" rx="14" fill="{PAPER}"/>' + txt(105, 290, '$ git push', 24, INK, 700) + txt(105, 330, 'school wi-fi', 20, '#5A6468')
+b += arrow(345, 260, 500, 230, CORAL, 5) + f'<path d="M430 220l20 20M450 220l-20 20" stroke="{CORAL}" stroke-width="6" stroke-linecap="round"/>'
+b += arrow(345, 380, 880, 470, MINT, 6)
+b += cloud(1020, 480, .9, PAPER) + txt(1020, 490, 'ssh.github.com', 20, INK, 700, 'middle')
+b += f'<rect x="820" y="120" width="320" height="150" rx="12" fill="#151D21"/>' + txt(845, 165, 'Host github.com', 20, '#C8A4F5') + txt(865, 200, 'Hostname ssh.github.com', 18, '#E8EEEC') + txt(865, 235, 'Port 443', 20, MINT, 700)
+scenes['posts/ssh-443'] = svg('net', b, 'ssh :443')
+
 # ───────────────────────── გენერაცია ─────────────────────────
 def chrome():
     for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',

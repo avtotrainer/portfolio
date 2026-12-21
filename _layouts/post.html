@@ -30,17 +30,22 @@ layout: default
       <h1>{{ page.title }}</h1>
       {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     </header>
+    {% include path-box.html where="top" %}
+    {% include passport.html %}
     {%- if page.image and page.image != '/assets/images/og.jpg' %}
     <img class="article__cover" src="{{ page.image | relative_url }}" alt="">
     {%- endif %}
     <div class="prose">
       {{ content }}
     </div>
+    {% include path-box.html where="bottom" %}
+    {%- unless found -%}
     {%- if is_post and page.previous or is_post and page.next %}
     <nav class="pager" aria-label="სხვა ჩანაწერები">
       {%- if page.previous %}<a class="card" href="{{ page.previous.url | relative_url }}"><span class="muted">← წინა</span><strong class="mt">{{ page.previous.title }}</strong></a>{% else %}<span></span>{% endif %}
       {%- if page.next %}<a class="card pager__next" href="{{ page.next.url | relative_url }}"><span class="muted">შემდეგი →</span><strong class="mt">{{ page.next.title }}</strong></a>{% endif %}
     </nav>
     {%- endif %}
+    {%- endunless %}
   </article>
 </div>
