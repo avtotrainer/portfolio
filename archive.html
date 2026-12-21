@@ -8,10 +8,10 @@ permalink: /archive/
 {%- assign all_tags = site.posts | map: "tags" | compact | uniq | sort -%}
 {%- assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
 <div class="filters" role="group" aria-label="თემის მიხედვით">
-  <button type="button" class="chip-btn" aria-pressed="true" data-filter="">ყველა <span>{{ site.posts.size }}</span></button>
+  <button type="button" class="chip-btn mt" aria-pressed="true" data-filter="">ყველა <span>{{ site.posts.size }}</span></button>
   {%- for t in all_tags %}
   {%- assign n = site.posts | where_exp: "p", "p.tags contains t" | size %}
-  <button type="button" class="chip-btn" aria-pressed="false" data-filter="{{ t }}">{{ t }} <span>{{ n }}</span></button>
+  <button type="button" class="chip-btn mt" aria-pressed="false" data-filter="{{ t }}">{{ t }} <span>{{ n }}</span></button>
   {%- endfor %}
 </div>
 

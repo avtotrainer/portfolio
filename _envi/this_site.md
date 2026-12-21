@@ -2,6 +2,7 @@
 layout: post
 title: ამ საიტის შაბლონი
 description: ამ საიტის მართვა
+image: "assets/images/guides/this_site.webp"
 ---
 
 ამ საიტის რეპოზიტორი ღიაა და განთავსებულია მისამართზე [github.com/avtotrainer/portfolio](https://github.com/avtotrainer/portfolio).

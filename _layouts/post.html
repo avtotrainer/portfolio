@@ -23,7 +23,7 @@ layout: default
     <header class="article__head">
       <div class="meta">
         {%- assign tag = page.tags | first -%}
-        {%- if tag %}<span class="tag">{{ tag }}</span>{% endif %}
+        {%- if tag %}<span class="tag mt">{{ tag }}</span>{% endif %}
         {%- if is_post %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y·%m·%d' }}</time>{% endif %}
         <span>{{ site.author }}</span>
       </div>

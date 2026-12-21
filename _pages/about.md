@@ -33,9 +33,9 @@ permalink: /about/
 <section class="about-block">
   <h2 class="about-block__title">რატომ სტატიკური საიტი</h2>
   <div class="post-grid">
-    <div class="card about-why"><span class="tag">სისწრაფე</span><strong class="mt">გვერდი წინასწარ არის აწყობილი</strong><span class="muted">დინამიკური საიტებისგან განსხვავებით, ჩატვირთვა არ არის დამოკიდებული პროგრამის კოდზე, სერვერის სიმძლავრესა და კავშირის ხარისხზე.</span></div>
-    <div class="card about-why"><span class="tag">სიმარტივე</span><strong class="mt">განახლება კოდში ჩარევის გარეშე</strong><span class="muted">გენერატორი საშუალებას იძლევა, საიტი განაახლო ისე, როგორც დინამიკური საიტების შემთხვევაში — ახალი ტექსტური ფაილით.</span></div>
-    <div class="card about-why"><span class="tag">ეკონომია</span><strong class="mt">საკმარისია უმრავლესობისთვის</strong><span class="muted">საიტების უმეტესობა სტატიკური საიტის შესაძლებლობებში ეტევა — მინიმალური დანახარჯით, როგორც ფულის, ისე დროის.</span></div>
+    <div class="card about-why"><span class="tag mt">სისწრაფე</span><strong class="mt">გვერდი წინასწარ არის აწყობილი</strong><span class="muted">დინამიკური საიტებისგან განსხვავებით, ჩატვირთვა არ არის დამოკიდებული პროგრამის კოდზე, სერვერის სიმძლავრესა და კავშირის ხარისხზე.</span></div>
+    <div class="card about-why"><span class="tag mt">სიმარტივე</span><strong class="mt">განახლება კოდში ჩარევის გარეშე</strong><span class="muted">გენერატორი საშუალებას იძლევა, საიტი განაახლო ისე, როგორც დინამიკური საიტების შემთხვევაში — ახალი ტექსტური ფაილით.</span></div>
+    <div class="card about-why"><span class="tag mt">ეკონომია</span><strong class="mt">საკმარისია უმრავლესობისთვის</strong><span class="muted">საიტების უმეტესობა სტატიკური საიტის შესაძლებლობებში ეტევა — მინიმალური დანახარჯით, როგორც ფულის, ისე დროის.</span></div>
   </div>
 </section>
 
