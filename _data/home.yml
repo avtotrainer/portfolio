@@ -7,8 +7,8 @@ topics:
       - { title: Jekyll, url: /articles/jekyll/ }
       - { title: SASS, url: /blog/2024/sass/ }
       - { title: CSS, url: /blog/2024/ecss/ }
-      - { title: Google შრიფტები, url: /articles/google_fonts/ }
-      - { title: ცვლადი შრიფტები, url: /articles/variable_fonts/ }
+      - { title: Google შრიფტები, url: /articles/google-fonts/ }
+      - { title: ცვლადი შრიფტები, url: /articles/variable-fonts/ }
   - glyph: "$_"
     title: Linux და გარემო
     links:
