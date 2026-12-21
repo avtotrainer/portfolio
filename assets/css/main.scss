@@ -276,7 +276,7 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .post-card__excerpt { font-size: 15px; line-height: 1.6; color: var(--muted); flex: 0 0 auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; align-self: stretch; }
 .post-card__more { font-size: 15px; font-weight: 600; color: var(--accent); margin-top: auto; padding-top: 4px; }
 .post-card--featured { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
-.post-card--featured .post-card__img { flex: 1 1 360px; width: auto; aspect-ratio: auto; min-height: 240px; }
+.post-card--featured .post-card__img { flex: 1 1 420px; min-width: 0; width: 100%; aspect-ratio: 16 / 9; align-self: center; }
 .post-card--featured .post-card__body { flex: 1 1 420px; padding: 36px; justify-content: center; }
 .post-card--featured .post-card__title { font-size: clamp(26px, 3vw, 34px); }
 .post-card--featured .post-card__excerpt { font-size: 17px; flex: 0 0 auto; -webkit-line-clamp: 3; line-clamp: 3; }

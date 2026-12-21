@@ -2,6 +2,7 @@
 layout: post
 title: Hosting
 tags: [Git]
+image: "assets/images/posts/github_hosting.webp"
 ---
 
 GitHub-ზე უფასო ჰოსტინგის შესახებ

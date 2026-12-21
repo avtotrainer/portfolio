@@ -2,6 +2,7 @@
 layout: post
 title: GitHub-ის გამოყენება
 tags: [Git]
+image: "assets/images/posts/ghub_https.webp"
 ---
 
 პოსტში ვისაუბრებ იმაზე, თუ როგორ შეიძლება GitHub რეპოზიტორებთან მუშაობა ქსელის

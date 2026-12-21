@@ -2,6 +2,7 @@
 layout: post
 title: OnLine Edit
 tags: [ვებ]
+image: "assets/images/posts/posts_online_edit.webp"
 ---
 ## პოსტების რედაქტირების ონლაინ რესურსები
 
