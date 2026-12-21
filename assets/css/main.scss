@@ -231,8 +231,8 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .prose { overflow-wrap: anywhere; }
 .prose > * + * { margin-top: 1.1em; }
 .prose p, .prose ul, .prose ol, .prose blockquote, .prose table, .prose pre { margin-bottom: 0; }
-.prose h2 { font-size: 30px; margin-top: 1.8em; scroll-margin-top: 24px; }
-.prose h3 { font-size: 23px; margin-top: 1.5em; scroll-margin-top: 24px; }
+.prose h2 { font-size: clamp(24px, 5vw, 30px); margin-top: 1.8em; scroll-margin-top: 24px; }
+.prose h3 { font-size: clamp(20px, 4vw, 23px); margin-top: 1.5em; scroll-margin-top: 24px; }
 .prose h4 { font-size: 19px; margin-top: 1.3em; }
 .prose ul, .prose ol { padding-left: 1.4em; }
 .prose li + li { margin-top: .35em; }
