@@ -75,6 +75,9 @@
     });
     btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-filter') === tag ? 'true' : 'false'); });
     if (empty) empty.hidden = shown > 0;
+    document.querySelectorAll('[data-filter-section]').forEach(function (sec) {
+      sec.hidden = !sec.querySelector('.post-card:not([hidden])');
+    });
   }
   btns.forEach(function (b) {
     b.addEventListener('click', function () {
