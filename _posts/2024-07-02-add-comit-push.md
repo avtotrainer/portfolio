@@ -2,6 +2,7 @@
 layout: post
 title: ავტომატური განახლების სკრიპტი (add, commit, push) 
 tags: [Git]
+image: "assets/images/posts/add-comit-push.webp"
 ---
 
 რეპოზიტორის გასაახლებლად მუდმივად გვიხდება სამი ბრძანების გამოყენება (add, commit, push). გონივრული იქნებოდა შესაბამისი სკრიპტის შექმნა

@@ -2,6 +2,7 @@
 layout: post
 title: Jekyll
 tags: [ვებ]
+image: "assets/images/posts/local-jekyll.webp"
 ---
 
 საიტის ლოკალში დასაწერად საჭიროა Jekyll-ის ლოკალურად ინსტალაცია.

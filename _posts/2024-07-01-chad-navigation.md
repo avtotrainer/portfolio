@@ -2,6 +2,7 @@
 layout: post
 title: NvChad ᲜᲐᲕᲘᲒᲐᲪᲘᲐ 
 tags: [გარემო]
+image: "assets/images/posts/chad-navigation.webp"
 ---
 
 

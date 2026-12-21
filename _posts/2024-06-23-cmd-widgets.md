@@ -2,6 +2,7 @@
 layout: post
 title: ბრძანების ვიჯეტები 
 tags: [Linux]
+image: "assets/images/posts/cmd-widgets.webp"
 ---
 
 ტერმინალის ბრძანების ხაზში შესაძლებელია სხვადასხვა ვიჯეტის გამოყენება
