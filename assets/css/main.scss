@@ -318,3 +318,16 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 .site-nav a { font-size: 14px; letter-spacing: .04em; }
 .hero h1 { font-size: clamp(30px, 4vw, 46px); line-height: 1.2; }
 .page-head h1, .article h1 { font-size: clamp(30px, 4vw, 46px); line-height: 1.2; }
+
+/* ── „ცვალებადი შრიფტები“ სტატიის ნიმუშები ── */
+@each $fam, $name in ("sans": "Noto Sans Georgian", "serif": "Noto Serif Georgian") {
+  @each $w in (100, 200, 300, 400, 500, 600, 700, 800, 900) {
+    .noto-#{$fam}-georgian-w#{$w} { font-family: $name, sans-serif; font-weight: $w; font-size: 20px; line-height: 1.8; }
+  }
+  @each $cls, $v in ("62": 62.5, "62\\.5": 62.5, "75": 75, "87": 87.5, "100": 100) {
+    .noto-#{$fam}-georgian-v#{$cls} { font-family: $name, sans-serif; font-weight: 400; font-size: 20px; line-height: 1.8; font-variation-settings: "wdth" #{$v}; }
+  }
+}
+.h1-serif, .h1-sans { font-size: 30px; line-height: 1.8; font-weight: 400; }
+.h1-serif { font-family: "Noto Serif Georgian", serif; }
+.h1-sans  { font-family: "Noto Sans Georgian", sans-serif; }
