@@ -17,7 +17,7 @@
   {%- endif %}
   <span class="post-card__body">
     <span class="meta"><span class="tag">{{ sec }}</span>{% if words > 30 %}<span>{{ mins }} წთ</span>{% endif %}</span>
-    <strong class="post-card__title">{{ d.title }}</strong>
+    <strong class="post-card__title mt">{{ d.title }}</strong>
     {%- if d.description %}<span class="post-card__desc">{{ d.description }}</span>{% endif %}
     {%- if text != "" %}<span class="post-card__excerpt">{{ text | truncatewords: 30 }}</span>{% endif %}
     <span class="post-card__more">{% if include.more %}{{ include.more }}{% else %}წაკითხვა{% endif %} →</span>

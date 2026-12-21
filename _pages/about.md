@@ -13,10 +13,10 @@ permalink: /about/
 <section class="about-block">
   <h2 class="about-block__title">ოთხი ნაბიჯი</h2>
   <ol class="about-steps">
-    <li class="card"><span class="about-steps__n">01</span><strong>Markdown</strong><span class="muted">კონტენტი უბრალო ტექსტურ ფაილებშია. Markdown გამარტივებული HTML-ია — ახალი ინფორმაციის დასამატებლად საკმარისია ტექსტური ფაილის დაწერა.</span></li>
-    <li class="card"><span class="about-steps__n">02</span><strong>Jekyll</strong><span class="muted">სტატიკური საიტების პოპულარული გენერატორი Markdown-ს სრულფასოვან HTML-ად თარგმნის.</span></li>
-    <li class="card"><span class="about-steps__n">03</span><strong>GitHub Pages</strong><span class="muted">GitHub-ის უფასო ჰოსტინგი. ცვლილება რეპოზიტორიში — და საიტი ავტომატურად ახლდება.</span></li>
-    <li class="card"><span class="about-steps__n">04</span><strong>din.ge + HTTPS</strong><span class="muted">ჩემი .ge დომენი მიბმულია GitHub-ზე, DNS-ს ვმართავ Cloudflare-ში, SSL/TLS სერტიფიკატი კი ავტომატურია.</span></li>
+    <li class="card"><span class="about-steps__n">01</span><strong class="mt">Markdown</strong><span class="muted">კონტენტი უბრალო ტექსტურ ფაილებშია. Markdown გამარტივებული HTML-ია — ახალი ინფორმაციის დასამატებლად საკმარისია ტექსტური ფაილის დაწერა.</span></li>
+    <li class="card"><span class="about-steps__n">02</span><strong class="mt">Jekyll</strong><span class="muted">სტატიკური საიტების პოპულარული გენერატორი Markdown-ს სრულფასოვან HTML-ად თარგმნის.</span></li>
+    <li class="card"><span class="about-steps__n">03</span><strong class="mt">GitHub Pages</strong><span class="muted">GitHub-ის უფასო ჰოსტინგი. ცვლილება რეპოზიტორიში — და საიტი ავტომატურად ახლდება.</span></li>
+    <li class="card"><span class="about-steps__n">04</span><strong class="mt">din.ge + HTTPS</strong><span class="muted">ჩემი .ge დომენი მიბმულია GitHub-ზე, DNS-ს ვმართავ Cloudflare-ში, SSL/TLS სერტიფიკატი კი ავტომატურია.</span></li>
   </ol>
 </section>
 
@@ -33,9 +33,9 @@ permalink: /about/
 <section class="about-block">
   <h2 class="about-block__title">რატომ სტატიკური საიტი</h2>
   <div class="post-grid">
-    <div class="card about-why"><span class="tag">სისწრაფე</span><strong>გვერდი წინასწარ არის აწყობილი</strong><span class="muted">დინამიკური საიტებისგან განსხვავებით, ჩატვირთვა არ არის დამოკიდებული პროგრამის კოდზე, სერვერის სიმძლავრესა და კავშირის ხარისხზე.</span></div>
-    <div class="card about-why"><span class="tag">სიმარტივე</span><strong>განახლება კოდში ჩარევის გარეშე</strong><span class="muted">გენერატორი საშუალებას იძლევა, საიტი განაახლო ისე, როგორც დინამიკური საიტების შემთხვევაში — ახალი ტექსტური ფაილით.</span></div>
-    <div class="card about-why"><span class="tag">ეკონომია</span><strong>საკმარისია უმრავლესობისთვის</strong><span class="muted">საიტების უმეტესობა სტატიკური საიტის შესაძლებლობებში ეტევა — მინიმალური დანახარჯით, როგორც ფულის, ისე დროის.</span></div>
+    <div class="card about-why"><span class="tag">სისწრაფე</span><strong class="mt">გვერდი წინასწარ არის აწყობილი</strong><span class="muted">დინამიკური საიტებისგან განსხვავებით, ჩატვირთვა არ არის დამოკიდებული პროგრამის კოდზე, სერვერის სიმძლავრესა და კავშირის ხარისხზე.</span></div>
+    <div class="card about-why"><span class="tag">სიმარტივე</span><strong class="mt">განახლება კოდში ჩარევის გარეშე</strong><span class="muted">გენერატორი საშუალებას იძლევა, საიტი განაახლო ისე, როგორც დინამიკური საიტების შემთხვევაში — ახალი ტექსტური ფაილით.</span></div>
+    <div class="card about-why"><span class="tag">ეკონომია</span><strong class="mt">საკმარისია უმრავლესობისთვის</strong><span class="muted">საიტების უმეტესობა სტატიკური საიტის შესაძლებლობებში ეტევა — მინიმალური დანახარჯით, როგორც ფულის, ისე დროის.</span></div>
   </div>
 </section>
 

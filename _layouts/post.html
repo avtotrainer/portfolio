@@ -38,8 +38,8 @@ layout: default
     </div>
     {%- if is_post and page.previous or is_post and page.next %}
     <nav class="pager" aria-label="სხვა ჩანაწერები">
-      {%- if page.previous %}<a class="card" href="{{ page.previous.url | relative_url }}"><span class="muted">← წინა</span><strong>{{ page.previous.title }}</strong></a>{% else %}<span></span>{% endif %}
-      {%- if page.next %}<a class="card pager__next" href="{{ page.next.url | relative_url }}"><span class="muted">შემდეგი →</span><strong>{{ page.next.title }}</strong></a>{% endif %}
+      {%- if page.previous %}<a class="card" href="{{ page.previous.url | relative_url }}"><span class="muted">← წინა</span><strong class="mt">{{ page.previous.title }}</strong></a>{% else %}<span></span>{% endif %}
+      {%- if page.next %}<a class="card pager__next" href="{{ page.next.url | relative_url }}"><span class="muted">შემდეგი →</span><strong class="mt">{{ page.next.title }}</strong></a>{% endif %}
     </nav>
     {%- endif %}
   </article>

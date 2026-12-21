@@ -63,7 +63,7 @@ layout: default
       {%- for s in site.data.home.steps %}
       <li>
         <span class="steps__n">{{ s.n }}</span>
-        <strong>{{ s.title }}</strong>
+        <strong class="mt">{{ s.title }}</strong>
         <span class="muted">{{ s.text }}</span>
         <a href="{{ s.link.url | relative_url }}">{{ s.link.title }} →</a>
       </li>

@@ -312,3 +312,9 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .about-stat--accent strong, .about-stat--accent span { color: var(--paper); }
 .about-why { padding: 24px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.6; }
 .about-why strong { font-family: var(--serif); font-size: 20px; line-height: 1.3; }
+
+/* მთავრული სათაურები: ცოტა მეტი ჰაერი ასოებს შორის */
+h1, h2, h3, h4, .mt { letter-spacing: .02em; }
+.site-nav a { font-size: 14px; letter-spacing: .04em; }
+.hero h1 { font-size: clamp(30px, 4vw, 46px); line-height: 1.2; }
+.page-head h1, .article h1 { font-size: clamp(30px, 4vw, 46px); line-height: 1.2; }
