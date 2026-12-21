@@ -92,9 +92,7 @@ layout: default
     <div><span class="kicker">სკოლები</span><h2>სადაც ვასწავლი</h2></div>
     <a class="more" href="{{ '/projects/' | relative_url }}">ყველა →</a>
   </div>
-  <div class="places">
-    {%- for p in schools limit: 3 %}{% include place-card.html p=p %}{% endfor %}
-  </div>
+  {% include card-grid.html docs=schools more="დეტალურად" %}
 </section>
 {%- endif %}
 

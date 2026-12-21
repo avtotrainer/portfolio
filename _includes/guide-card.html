@@ -3,20 +3,22 @@
   {%- when 'python' -%}{%- assign sec = 'პითონი' -%}
   {%- when 'linux' -%}{%- assign sec = 'ლინუქსი' -%}
   {%- when 'envi' -%}{%- assign sec = 'გარემო' -%}
+  {%- when 'projects' -%}{%- assign sec = 'სკოლა' -%}
   {%- else -%}{%- assign sec = 'სტატია' -%}
 {%- endcase -%}
 {%- assign text = d.content | strip_html | normalize_whitespace -%}
 {%- assign words = text | number_of_words -%}
 {%- assign mins = words | divided_by: 150 | plus: 1 -%}
+{%- assign photo = d.photo | default: d.image -%}
 <a class="card post-card" href="{% if d.redirect %}{{ d.redirect }}{% else %}{{ d.url | relative_url }}{% endif %}" data-tag="{{ sec }}">
-  {%- if d.image and d.image != '/assets/images/og.jpg' %}
-  <img class="post-card__img" src="{{ d.image | relative_url }}" alt="" loading="lazy">
+  {%- if photo and photo != '/assets/images/og.jpg' %}
+  <img class="post-card__img" src="{{ photo | relative_url }}" alt="" loading="lazy">
   {%- endif %}
   <span class="post-card__body">
-    <span class="meta"><span class="tag">{{ sec }}</span><span>{{ mins }} წთ</span></span>
+    <span class="meta"><span class="tag">{{ sec }}</span>{% if words > 30 %}<span>{{ mins }} წთ</span>{% endif %}</span>
     <strong class="post-card__title">{{ d.title }}</strong>
     {%- if d.description %}<span class="post-card__desc">{{ d.description }}</span>{% endif %}
-    <span class="post-card__excerpt">{{ text | truncatewords: 30 }}</span>
-    <span class="post-card__more">წაკითხვა →</span>
+    {%- if text != "" %}<span class="post-card__excerpt">{{ text | truncatewords: 30 }}</span>{% endif %}
+    <span class="post-card__more">{% if include.more %}{{ include.more }}{% else %}წაკითხვა{% endif %} →</span>
   </span>
 </a>
