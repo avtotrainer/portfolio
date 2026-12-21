@@ -59,3 +59,30 @@
     block.appendChild(b);
   });
 })();
+
+// ბლოგის ფილტრი თემების მიხედვით
+(function () {
+  var btns = document.querySelectorAll('.chip-btn[data-filter]');
+  var cards = document.querySelectorAll('#posts .post-card');
+  var empty = document.querySelector('.filters-empty');
+  if (!btns.length) return;
+  function apply(tag) {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = !tag || c.getAttribute('data-tag') === tag;
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-filter') === tag ? 'true' : 'false'); });
+    if (empty) empty.hidden = shown > 0;
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var tag = b.getAttribute('data-filter');
+      apply(tag);
+      history.replaceState(null, '', tag ? '#' + encodeURIComponent(tag) : location.pathname);
+    });
+  });
+  var initial = decodeURIComponent(location.hash.slice(1));
+  if (initial) apply(initial);
+})();

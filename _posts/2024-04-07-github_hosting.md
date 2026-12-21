@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Hosting
+tags: [Git]
 ---
 
 GitHub-ზე უფასო ჰოსტინგის შესახებ

@@ -4,11 +4,25 @@ title: ბლოგი
 kicker: ჩანაწერები
 lead: მოკლე ჩანიშვნები ყოველდღიური მუშაობიდან: ბრძანებები, კონფიგურაციები, აღმოჩენები.
 ---
-<ul class="post-list">
-  {%- for post in paginator.posts %}
-  {% include post-row.html post=post %}
+{%- assign all_tags = site.posts | map: "tags" | compact | uniq | sort -%}
+<div class="filters" role="group" aria-label="თემის მიხედვით">
+  <button type="button" class="chip-btn" aria-pressed="true" data-filter="">ყველა <span>{{ site.posts.size }}</span></button>
+  {%- for t in all_tags %}
+  {%- assign n = site.posts | where_exp: "p", "p.tags contains t" | size %}
+  <button type="button" class="chip-btn" aria-pressed="false" data-filter="{{ t }}">{{ t }} <span>{{ n }}</span></button>
   {%- endfor %}
-</ul>
+</div>
+
+<div class="post-grid" id="posts">
+  {%- for post in paginator.posts %}
+  {%- if forloop.first and paginator.page == 1 %}
+  {% include post-card.html post=post featured=true %}
+  {%- else %}
+  {% include post-card.html post=post %}
+  {%- endif %}
+  {%- endfor %}
+</div>
+<p class="muted filters-empty" hidden>ამ თემაზე ჩანაწერი ჯერ არ არის.</p>
 
 {%- if paginator.total_pages > 1 %}
 <nav class="pagination" aria-label="გვერდები">
@@ -21,4 +35,4 @@ lead: მოკლე ჩანიშვნები ყოველდღიუ
   {%- if paginator.next_page %}<a href="{{ paginator.next_page_path | relative_url }}">შემდეგი →</a>{% endif %}
 </nav>
 {%- endif %}
-<p><a class="more" href="{{ '/archive/' | relative_url }}">სრული არქივი →</a></p>
+<p class="blog-archive"><a class="more" href="{{ '/archive/' | relative_url }}">არქივი წლების მიხედვით →</a></p>
