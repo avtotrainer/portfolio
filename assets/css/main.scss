@@ -331,3 +331,68 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 .h1-serif, .h1-sans { font-size: 30px; line-height: 1.8; font-weight: 400; }
 .h1-serif { font-family: "Noto Serif Georgian", serif; }
 .h1-sans  { font-family: "Noto Sans Georgian", sans-serif; }
+
+/* ── დონე ── */
+.level { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; white-space: nowrap; color: var(--ink); }
+.level::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #6CC08B; }
+.level--საშუალო::before { background: #E5B94C; }
+.level--გამოცდილი::before { background: #E8735A; }
+
+/* ── სტატიის პასპორტი ── */
+.passport { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: 14px 36px; padding: 18px 22px; margin: 0 0 28px; }
+.passport__item { margin: 0; min-width: 0; }
+.passport__item--goal { grid-column: 1 / -1; padding-top: 12px; border-top: 1px dashed var(--line); }
+.passport dt { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.passport dd { margin: 0; font-size: 15px; line-height: 1.45; }
+.passport__item--goal dd { font-weight: 600; color: var(--accent); }
+@media (max-width: 560px) { .passport { grid-template-columns: max-content minmax(0, 1fr); } .passport__item--wide, .passport__item--goal { grid-column: 1 / -1; } }
+
+/* ── სასწავლო გზა სტატიაში ── */
+.pathbox { margin: 0 0 16px; padding: 0; overflow: hidden; }
+.pathbox > summary { display: flex; align-items: center; gap: 14px; padding: 14px 20px; cursor: pointer; list-style: none; }
+.pathbox > summary::-webkit-details-marker { display: none; }
+.pathbox > summary::after { content: "▾"; margin-left: auto; color: var(--muted); transition: transform .2s; }
+.pathbox[open] > summary::after { transform: rotate(180deg); }
+.pathbox__glyph, .pathcard__glyph { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--accent); color: var(--paper); font-family: var(--mono); font-weight: 700; font-size: 15px; }
+.pathbox__txt { display: flex; flex-direction: column; min-width: 0; }
+.pathbox__kicker { font-size: 12px; font-weight: 700; letter-spacing: .05em; color: var(--warm); }
+.pathbox__txt strong { font-size: 16px; }
+.pathbox__bar { display: flex; gap: 4px; margin-left: auto; }
+.pathbox__bar i { width: 16px; height: 6px; border-radius: 3px; background: var(--line); }
+.pathbox__bar i.on { background: var(--accent); }
+.pathbox__list { margin: 0; padding: 4px 20px 8px 56px; font-size: 15px; line-height: 1.5; }
+.pathbox__list li + li { margin-top: 6px; }
+.pathbox__list a { color: var(--ink); text-decoration: none; }
+.pathbox__list a:hover { color: var(--accent); }
+.pathbox__list li[aria-current] a { color: var(--accent); font-weight: 700; }
+.pathbox__all { display: block; padding: 4px 20px 16px 56px; font-size: 14px; font-weight: 600; }
+@media (max-width: 560px) { .pathbox__bar { display: none; } .pathbox__list, .pathbox__all { padding-left: 40px; } }
+
+.pathnext { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 56px; }
+.pathnext a { display: flex; flex-direction: column; gap: 6px; padding: 18px 22px; text-decoration: none; color: var(--ink); }
+.pathnext a:hover { border-color: var(--accent); }
+.pathnext__next { text-align: right; background: var(--accent-soft) !important; border-color: transparent !important; }
+.pathnext__next strong { color: var(--accent); }
+@media (max-width: 560px) { .pathnext { grid-template-columns: 1fr; } }
+
+/* ── სწავლის გზების გვერდი ── */
+.paths { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); gap: 24px; }
+.pathcard { display: flex; flex-direction: column; gap: 18px; padding: 28px; }
+.pathcard--main { grid-column: 1 / -1; border-top: 4px solid var(--accent); }
+.pathcard__head { display: flex; gap: 16px; align-items: flex-start; }
+.pathcard__head h2 { font-size: 26px; margin: 6px 0; }
+.pathcard__head p { margin: 0; }
+.pathcard__glyph { width: 52px; height: 52px; font-size: 17px; }
+.pathcard__steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.pathcard--main .pathcard__steps { grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 2px 24px; }
+.pathcard__steps a { display: flex; align-items: center; gap: 14px; padding: 10px 6px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.pathcard__steps a:hover strong { color: var(--accent); }
+.pathcard__n { font-family: var(--mono); font-size: 13px; color: var(--accent); }
+.pathcard__t { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.pathcard__t .muted { font-size: 14px; line-height: 1.4; }
+.pathcard .btn { align-self: flex-start; margin-top: auto; }
+
+/* ── სავარჯიშოები და პასუხები ── */
+.prose details { border: 1px solid var(--line); border-radius: 14px; background: var(--paper); padding: 12px 18px; }
+.prose details > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.prose details[open] > summary { margin-bottom: 10px; }

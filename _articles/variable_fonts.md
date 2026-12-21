@@ -3,6 +3,9 @@ layout: post
 title: ᲪᲕᲐᲚᲔᲑᲐᲓᲘ ᲨᲠᲘᲤᲢᲔᲑᲘ
 description: ვარიაციები ერთი და იგივე შრიფტიდან
 image: "assets/images/guides/variable_fonts.webp"
+level: საშუალო
+needs: "CSS-ის საწყისები"
+goal: "შრიფტის სისქისა და სიგანის მართვა CSS-ით"
 ---
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wdth,wght@62.5..100,100..900&family=Noto+Serif+Georgian:wdth,wght@62.5..100,100..900&display=swap">
 

@@ -3,6 +3,9 @@ layout: post
 title: ამ საიტის შაბლონი
 description: ამ საიტის მართვა
 image: "assets/images/guides/this_site.webp"
+level: საშუალო
+needs: "GitHub ანგარიში"
+goal: "ამ საიტის ასლი — შენთვის"
 ---
 ამ საიტის რეპოზიტორი ღიაა და განთავსებულია მისამართზე [github.com/avtotrainer/portfolio](https://github.com/avtotrainer/portfolio). შეგიძლიათ დააკოპიროთ (Fork) და საკუთარ საიტად აქციოთ.
 

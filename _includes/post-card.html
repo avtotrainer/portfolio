@@ -9,6 +9,7 @@
   <span class="post-card__body">
     <span class="meta">
       {%- if tag %}<span class="tag mt">{{ tag }}</span>{% endif %}
+      {%- if p.level %}<span class="level level--{{ p.level }}">{{ p.level }}</span>{% endif %}
       <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%Y·%m·%d' }}</time>
       <span>· {{ mins }} წთ</span>
     </span>
