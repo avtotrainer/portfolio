@@ -162,14 +162,6 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .post-row strong { flex: 1 1 260px; font-size: 19px; font-weight: 600; }
 
 /* სკოლები, სახელმძღვანელოები */
-.places { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-.place { overflow: hidden; display: flex; flex-direction: column; }
-.place img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-.place__ph { width: 100%; height: 120px; }
-.place__ph { display: flex; align-items: center; justify-content: center; background: var(--accent-soft); color: var(--accent); font-family: var(--serif); font-size: 44px; font-weight: 700; }
-.place__body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 6px; }
-.place__body strong { font-family: var(--serif); font-size: 21px; }
-.place__body .muted { font-size: 15px; }
 .guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
 .guide { padding: 20px 24px; display: flex; flex-direction: column; gap: 4px; }
 .guide strong { font-size: 18px; }
