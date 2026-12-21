@@ -292,3 +292,5 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .post-card--featured:not(:has(img)) { background: var(--paper); border-top: 4px solid var(--accent); }
 .blog-archive { margin-top: 40px; }
 @media (max-width: 640px) { .post-grid { grid-template-columns: 1fr; } .post-card--featured .post-card__body { padding: 24px; } }
+.post-card__desc { font-size: 15px; font-weight: 600; color: var(--ink-2); line-height: 1.45; }
+.post-card__desc + .post-card__excerpt { -webkit-line-clamp: 3; line-clamp: 3; }

@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{%- assign guides = site.articles.size | plus: site.python.size | plus: site.linux.size | plus: site.envi.size -%}
+{%- assign guides = site.articles | concat: site.python | concat: site.linux | concat: site.envi | where_exp: "d", "d.index != false" | size -%}
 {%- assign schools = site.projects | where: "kind", "school" -%}
 <section class="hero grid-paper">
   <div class="wrap hero__in">
