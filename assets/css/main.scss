@@ -294,3 +294,12 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 @media (max-width: 640px) { .post-grid { grid-template-columns: 1fr; } .post-card--featured .post-card__body { padding: 24px; } }
 .post-card__desc { font-size: 15px; font-weight: 600; color: var(--ink-2); line-height: 1.45; }
 .post-card__desc + .post-card__excerpt { -webkit-line-clamp: 3; line-clamp: 3; }
+
+/* არქივი */
+.year-jump { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: -12px 0 24px; font-family: var(--mono); font-size: 15px; }
+.year-jump a { padding: 8px 4px; }
+.year-group { scroll-margin-top: 24px; }
+.year-group[hidden] { display: none; }
+.year-group + .year-group { margin-top: 56px; }
+.year-group__head { display: flex; align-items: baseline; gap: 16px; padding-bottom: 12px; margin-bottom: 24px; border-bottom: 2px solid var(--ink); font-size: clamp(30px, 4vw, 44px); }
+.year-group__head small { font-family: var(--sans); font-size: 15px; font-weight: 500; color: var(--muted); }
