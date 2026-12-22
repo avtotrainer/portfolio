@@ -407,10 +407,12 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 .table-wrap { overflow-x: auto; margin: 1.2em 0; }
 .table-wrap > table { display: table; width: 100%; margin: 0; }
 @media (max-width: 560px) {
-  .prose table { font-size: 15px; }
-  .prose th, .prose td { padding: 7px 9px; }
+  .prose table { font-size: 14px; }
+  .prose th { white-space: normal; }
+  .prose th, .prose td { padding: 6px; }
+  .prose td code { font-size: .8em; padding: 1px 4px; }
   // გრძელი ერთსიტყვიანი სათაურები (მაგ. „სახელმძღვანელოები“) ეკრანში ჩაეტიოს
-  .page-head h1 { font-size: clamp(21px, 6.6vw, 30px); }
+  .page-head h1 { font-size: clamp(20px, 6.2vw, 30px); }
   h1, h2 { overflow-wrap: break-word; }
   // სწავლის გზების ბარათები
   .pathcard { padding: 20px 16px; gap: 14px; }
