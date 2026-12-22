@@ -399,3 +399,27 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 
 // ცხრილის სათაურები ერთ ხაზზე
 .prose th { white-space: nowrap; }
+
+// ── ტელეფონი და პლანშეტი ──
+// ცხრილი ისედაც გვერდზე სქროლავს — სიტყვებს შუაზე ნუ გაჭრის
+.prose table { overflow-wrap: normal; }
+// ცხრილი ჩარჩოში: ჯერ ეკრანზე ეტევა, გვერდზე სქროლავს მხოლოდ მაშინ, როცა მართლა ფართოა
+.table-wrap { overflow-x: auto; margin: 1.2em 0; }
+.table-wrap > table { display: table; width: 100%; margin: 0; }
+@media (max-width: 560px) {
+  .prose table { font-size: 14px; }
+  .prose th { white-space: normal; }
+  .prose th, .prose td { padding: 6px; }
+  .prose td code { font-size: .8em; padding: 1px 4px; }
+  // გრძელი ერთსიტყვიანი სათაურები (მაგ. „სახელმძღვანელოები“) ეკრანში ჩაეტიოს
+  .page-head h1 { font-size: clamp(20px, 6.2vw, 30px); }
+  h1, h2 { overflow-wrap: break-word; }
+  // სწავლის გზების ბარათები
+  .pathcard { padding: 20px 16px; gap: 14px; }
+  .pathcard__head { flex-direction: column; gap: 12px; }
+  .pathcard__head h2 { font-size: 22px; }
+  .pathcard__steps a { flex-wrap: wrap; align-items: flex-start; gap: 4px 12px; padding: 12px 2px; }
+  .pathcard__n { padding-top: 3px; }
+  .pathcard__t { flex: 1 1 calc(100% - 40px); }
+  .pathcard__steps .level { margin-left: 32px; }
+}

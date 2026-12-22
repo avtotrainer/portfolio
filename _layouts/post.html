@@ -36,7 +36,7 @@ layout: default
     <img class="article__cover" src="{{ page.image | relative_url }}" alt="">
     {%- endif %}
     <div class="prose">
-      {{ content }}
+      {{ content | replace: '<table>', '<div class="table-wrap"><table>' | replace: '</table>', '</table></div>' }}
     </div>
     {% include path-box.html where="bottom" %}
     {%- unless found -%}
