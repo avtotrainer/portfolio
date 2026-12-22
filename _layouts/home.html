@@ -2,7 +2,8 @@
 layout: default
 ---
 {%- assign guides = site.articles | concat: site.python | concat: site.linux | concat: site.envi | where_exp: "d", "d.index != false" | size -%}
-{%- assign schools = site.projects | where: "kind", "school" -%}
+{%- assign schools = "" | split: "" -%}
+{%- if site.show_schools -%}{%- assign schools = site.projects | where: "kind", "school" -%}{%- endif -%}
 <section class="hero grid-paper">
   <div class="wrap hero__in">
     <div class="hero__text">
@@ -87,7 +88,7 @@ layout: default
   </ul>
 </section>
 
-{%- if site.projects.size > 0 %}
+{%- if schools.size > 0 %}
 <section class="wrap section">
   <div class="section__head">
     <div><span class="kicker">სკოლები</span><h2>სადაც ვასწავლი</h2></div>

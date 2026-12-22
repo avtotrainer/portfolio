@@ -71,10 +71,11 @@ navigation:
     url: /articles/
   - title: ბლოგი
     url: /blog/
-  - title: სკოლები
-    url: /projects/
   - title: ეს საიტი
     url: /about/
+
+# სკოლების ბლოკი მთავარ გვერდზე (იხ. collections → projects)
+show_schools: false
 
 # Google Analytics (ცარიელი = გამორთულია)
 analytics:
@@ -85,8 +86,10 @@ markdown: kramdown
 
 # კოლექციები
 collections:
+  # სკოლები დროებით დამალულია. დასაბრუნებლად: output: true, show_schools: true,
+  # _pages/projects.md-ში published: true და მენიუში „სკოლები“ (url: /projects/)
   projects:
-    output: true
+    output: false
     permalink: /projects/:name/
     order:
       - ikaro.md
