@@ -57,6 +57,7 @@
       });
     });
     block.appendChild(b);
+    block.classList.add('has-copy');
   });
 })();
 

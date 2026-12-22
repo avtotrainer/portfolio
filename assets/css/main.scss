@@ -123,6 +123,13 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .term__dots i { width: 10px; height: 10px; border-radius: 50%; background: #E8735A; }
 .term__dots i:nth-child(2) { background: #E5B94C; }
 .term__dots i:nth-child(3) { background: #6CC08B; }
+// პლანშეტი: ფოტო ტექსტის გვერდით
+@media (min-width: 700px) and (max-width: 1100px) {
+  .hero__in { flex-wrap: nowrap; gap: 40px; padding-block: 64px 80px; }
+  .hero__text { flex: 1 1 0; }
+  .hero__photo { flex: 0 0 38%; }
+  .term { left: -16px; bottom: -24px; font-size: 12px; padding: 12px 14px; }
+}
 @media (max-width: 640px) {
   .hero__in { padding-block: 48px 64px; gap: 48px; }
   .term { left: 12px; bottom: -24px; font-size: 12px; }
@@ -243,6 +250,8 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .prose pre code { font-family: inherit; background: none; padding: 0; }
 .copy-btn { position: absolute; top: 8px; right: 8px; min-height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid #3A474C; background: #26323A; color: #E8EEEC; font: 13px var(--sans); cursor: pointer; opacity: .85; }
 .copy-btn:hover, .copy-btn:focus-visible { opacity: 1; }
+// ღილაკისთვის ადგილი კოდის ზემოთ, რომ პირველ ხაზს არ გადაეფაროს
+.has-copy pre { padding-top: 50px; }
 .highlight .c, .highlight .c1, .highlight .cm, .highlight .cs { color: #7F8C89; font-style: italic; }
 .highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .nt { color: #F0A35E; }
 .highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sd, .highlight .se, .highlight .sh, .highlight .si, .highlight .sx, .highlight .sr { color: #E5B94C; }
