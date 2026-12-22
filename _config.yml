@@ -101,6 +101,7 @@ collections:
     output: true
     permalink: /python/:name/
     order:
+      - start.md
       - venv.md
       - pip.md
   envi:
@@ -115,6 +116,7 @@ collections:
     permalink: /linux/:name/
     order:
       - intro.md
+      - terminal.md
       - szh.md
 
 sass:

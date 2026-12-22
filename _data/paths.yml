@@ -9,6 +9,7 @@
   desc: ნულიდან — საკუთარ დომენზე გამოქვეყნებულ საიტამდე. ზუსტად ისე, როგორც ეს საიტია აწყობილი.
   steps:
     - { url: /articles/markdown/, title: Markdown — ტექსტის ენა }
+    - { url: /articles/html-basics/, title: HTML — ვებგვერდის აგებულება }
     - { url: /blog/2024/ease_site/, title: პირველი საიტი GitHub Pages-ზე }
     - { url: /articles/css-basics/, title: CSS — საიტის გალამაზება }
     - { url: /articles/jekyll/, title: Jekyll — საიტი Markdown ფაილებიდან }
@@ -24,6 +25,7 @@
   level: დამწყები
   desc: კოდის შენახვა, გაგზავნა და სინქრონიზაცია — სკოლის შეზღუდულ ქსელშიც.
   steps:
+    - { url: /articles/git-basics/, title: Git-ის საწყისები — პირველი commit }
     - { url: /blog/2025/ssh/, title: SSH გასაღები GitHub-ისთვის }
     - { url: /blog/2024/add-comit-push/, title: "add · commit · push ერთი ბრძანებით" }
     - { url: /blog/2024/gitpull/, title: git pull — merge თუ rebase }
@@ -43,10 +45,11 @@
 - id: terminal
   title: Linux და ტერმინალი
   glyph: "$_"
-  level: საშუალო
+  level: დამწყები
   desc: სისტემის არჩევიდან — ტერმინალისა და კლავიატურის სრულ მორგებამდე.
   steps:
     - { url: /linux/intro/, title: რომელი Linux რისთვის }
+    - { url: /linux/terminal/, title: ტერმინალის პირველი ბრძანებები }
     - { url: /articles/szh/, title: ZSH და oh-my-zsh }
     - { url: /blog/2024/cmd-widgets/, title: ბრძანების ხაზის კლავიშები }
     - { url: /articles/i3/, title: Manjaro i3 — პირველი დღე }
@@ -79,7 +82,8 @@
   title: პითონის პროექტი
   glyph: "py"
   level: დამწყები
-  desc: სუფთა გარემო ყოველი პროექტისთვის.
+  desc: დაყენებიდან პირველ პროგრამამდე და სუფთა გარემომდე ყოველი პროექტისთვის.
   steps:
+    - { url: /python/start/, title: დაყენება და პირველი პროგრამა }
     - { url: /python/venv/, title: ვირტუალური გარემო }
     - { url: /python/pip/, title: pip-ის განახლება }

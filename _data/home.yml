@@ -5,6 +5,7 @@ topics:
     title: ვებ-საიტები
     links:
       - { title: Markdown, url: /articles/markdown/ }
+      - { title: HTML-ის საწყისები, url: /articles/html-basics/ }
       - { title: CSS-ის საწყისები, url: /articles/css-basics/ }
       - { title: Jekyll, url: /articles/jekyll/ }
       - { title: SASS, url: /blog/2024/sass/ }
@@ -16,6 +17,7 @@ topics:
     links:
       - { title: Manjaro i3, url: /articles/i3/ }
       - { title: Linux-ები, url: /linux/intro/ }
+      - { title: ტერმინალი, url: /linux/terminal/ }
       - { title: NvChad, url: /blog/2024/nvchad/ }
       - { title: NvimTree, url: /articles/nvimtree/ }
       - { title: ZSH, url: /articles/szh/ }
@@ -30,11 +32,13 @@ topics:
   - glyph: "py"
     title: პითონი
     links:
+      - { title: პირველი პროგრამა, url: /python/start/ }
       - { title: ვირტუალური გარემო, url: /python/venv/ }
       - { title: pip, url: /python/pip/ }
   - glyph: "git"
     title: Git და GitHub
     links:
+      - { title: Git-ის საწყისები, url: /articles/git-basics/ }
       - { title: add · commit · push, url: /blog/2024/add-comit-push/ }
       - { title: git pull, url: /blog/2024/gitpull/ }
       - { title: საკუთარი დომენი, url: /blog/2024/github_hosting/ }
