@@ -1,0 +1,26 @@
+{%- comment -%}
+  კომენტარები Giscus-ით — ინახება GitHub Discussions-ში (avtotrainer/portfolio).
+  პარამეტრები: _config.yml → giscus. თუ category_id ცარიელია, ბლოკი არ ჩანს.
+  გვერდზე გამოსართავად front matter-ში: comments: false
+{%- endcomment -%}
+{%- if site.giscus.category_id and page.comments != false %}
+<section class="comments" id="comments" aria-labelledby="comments-title">
+  <h2 id="comments-title">კომენტარები</h2>
+  <p class="muted comments__note">კითხვა, შენიშვნა ან შეცდომა იპოვე? დაწერე აქ. კომენტარისთვის <a href="https://github.com/signup">GitHub-ის ანგარიში</a> დაგჭირდება; კომენტარები ინახება <a href="https://github.com/{{ site.giscus.repo }}/discussions">GitHub Discussions</a>-ში.</p>
+  <script src="https://giscus.app/client.js"
+          data-repo="{{ site.giscus.repo }}"
+          data-repo-id="{{ site.giscus.repo_id }}"
+          data-category="{{ site.giscus.category }}"
+          data-category-id="{{ site.giscus.category_id }}"
+          data-mapping="pathname"
+          data-strict="1"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="preferred_color_scheme"
+          data-lang="en"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async></script>
+</section>
+{%- endif %}
