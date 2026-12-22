@@ -17,12 +17,12 @@ goal: "ამ საიტის ასლი — შენთვის"
 navigation:
   - title: მთავარი
     url: /
+  - title: სწავლა
+    url: /paths/
   - title: სახელმძღვანელოები
     url: /articles/
   - title: ბლოგი
     url: /blog/
-  - title: სკოლები
-    url: /projects/
   - title: ეს საიტი
     url: /about/
 ```
