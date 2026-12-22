@@ -18,6 +18,7 @@ topics:
       - { title: Manjaro i3, url: /articles/i3/ }
       - { title: Linux-ები, url: /linux/intro/ }
       - { title: ტერმინალი, url: /linux/terminal/ }
+      - { title: Windows-ის ტერმინალი, url: /articles/windows-terminal/ }
       - { title: NvChad, url: /blog/2024/nvchad/ }
       - { title: NvimTree, url: /articles/nvimtree/ }
       - { title: ZSH, url: /articles/szh/ }

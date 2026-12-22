@@ -50,6 +50,7 @@
   steps:
     - { url: /linux/intro/, title: რომელი Linux რისთვის }
     - { url: /linux/terminal/, title: ტერმინალის პირველი ბრძანებები }
+    - { url: /articles/windows-terminal/, title: Windows-ის ტერმინალი — შედარება }
     - { url: /articles/szh/, title: ZSH და oh-my-zsh }
     - { url: /blog/2024/cmd-widgets/, title: ბრძანების ხაზის კლავიშები }
     - { url: /articles/i3/, title: Manjaro i3 — პირველი დღე }
