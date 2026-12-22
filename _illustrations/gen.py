@@ -505,6 +505,17 @@ b += window(750, 150, 380, 330, dark=True, title='python hello.py')
 b += geo(780, 240, 'რა გქვია? ლუკა', 22, '#E8EEEC', 400) + geo(780, 290, 'გამარჯობა, ლუკა', 22, MINT, 600) + geo(780, 340, 'მოსწავლე ხარ', 22, AMBER, 600)
 scenes['guides/python-start'] = svg('py', b, 'python')
 
+# Windows-ის ტერმინალი — bash და PowerShell გვერდიგვერდ
+b = window(70, 110, 500, 400, dark=True, title='bash')
+for i, (t, c) in enumerate((('$ pwd', MINT), ('/home/luka', '#E8EEEC'), ('$ ls -a', MINT), ('$ cp a.txt b.txt', MINT), ('$ rm b.txt', MINT), ('$ cat a.txt', MINT))):
+    b += txt(100, 200 + i * 48, t, 22, c, 700 if c == MINT else 400)
+b += f'<rect x="570" y="270" width="60" height="70" rx="10" fill="{PAPER}"/>' + txt(600, 318, '=', 40, '#4C3F91', 700, 'middle')
+b += window(630, 110, 500, 400, title='PowerShell')
+b += f'<rect x="630" y="154" width="500" height="356" fill="#012456"/><path d="M630 492v0a18 18 0 0 0 18 18h464a18 18 0 0 0 18-18v0z" fill="#012456"/>'
+for i, (t, c) in enumerate((('PS C:\\> Get-Location', '#F5F5A0'), ('C:\\Users\\luka', '#E8EEEC'), ('PS C:\\> ls -Force', '#F5F5A0'), ('PS C:\\> Copy-Item', '#F5F5A0'), ('PS C:\\> Remove-Item', '#F5F5A0'), ('PS C:\\> Get-Content', '#F5F5A0'))):
+    b += txt(655, 200 + i * 48, t, 20, c, 700 if c != '#E8EEEC' else 400)
+scenes['guides/windows-terminal'] = svg('env', b, 'bash ↔ powershell')
+
 # ───────────────────────── გენერაცია ─────────────────────────
 def chrome():
     for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
