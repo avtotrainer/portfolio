@@ -47,8 +47,8 @@ layout: default
     <article class="card topic">
       <span class="topic__glyph" aria-hidden="true">{{ t.glyph | escape }}</span>
       <h3>{{ t.title }}</h3>
-      <ul class="chips">
-        {%- for l in t.links %}<li><a href="{{ l.url | relative_url }}">{{ l.title }}</a></li>{% endfor -%}
+      <ul class="topic__links">
+        {%- for l in t.links %}<li><a class="mt" href="{{ l.url | relative_url }}">{{ l.title }}</a></li>{% endfor -%}
       </ul>
     </article>
     {%- endfor %}

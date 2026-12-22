@@ -144,6 +144,10 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .topic { padding: 28px 24px; display: flex; flex-direction: column; gap: 14px; }
 .topic h3 { font-size: 21px; }
 .topic__glyph { width: 48px; height: 48px; border-radius: 14px; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-weight: 600; font-size: 17px; }
+.topic__links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.topic__links a { display: block; padding: 5px 0; font-size: 14px; font-weight: 600; letter-spacing: .03em; line-height: 1.45; color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+.topic__links li:last-child a { border-bottom: 0; }
+.topic__links a:hover { color: var(--ink); }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; font-size: 14px; line-height: 1.4; padding: 6px 12px; border-radius: 999px; background: var(--chip); color: var(--ink); text-decoration: none; }
 .chips a:hover { background: var(--accent-soft); color: var(--accent); }
