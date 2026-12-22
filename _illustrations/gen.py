@@ -461,6 +461,50 @@ for i in range(2):
     b += f'<rect x="{806 + i * 165}" y="272" width="118" height="70" rx="10" fill="{(MINT, AMBER)[i]}"/>' + lines(806 + i * 165, 362, [110, 90, 100, 70], '#C9D3D0', gap=24, h=8)
 scenes['guides/css-basics'] = svg('web', b, 'css')
 
+# HTML-ის საწყისები — ტეგები და მათი შედეგი
+b = window(80, 100, 520, 430, dark=True, title='index.html')
+for i, (t, c, ind) in enumerate((('&lt;body&gt;', '#C8A4F5', 0), ('&lt;h1&gt;', AMBER, 1), ('გამარჯობა!', '#E8EEEC', 2), ('&lt;/h1&gt;', AMBER, 1), ('&lt;p&gt;', AMBER, 1), ('ჩემი გვერდი', '#E8EEEC', 2), ('&lt;/p&gt;', AMBER, 1), ('&lt;/body&gt;', '#C8A4F5', 0))):
+    b += (geo if ord(t[0]) > 1000 else txt)(115 + ind * 34, 190 + i * 40, t, 22, c, 400)
+b += arrow(620, 315, 680, 315, INK, 6)
+b += window(700, 140, 420, 340, title='ბრაუზერი')
+b += geo(735, 250, 'გამარჯობა!', 40, INK, 800) + geo(735, 305, 'ჩემი გვერდი', 24, INK, 400)
+b += f'<rect x="735" y="345" width="150" height="90" rx="10" fill="{MINT}"/><path d="M745 425l40-45 30 30 20-20 40 35z" fill="{TEAL}"/>'
+scenes['guides/html-basics'] = svg('web', b, 'html')
+
+# Git-ის საწყისები — commit-ების ჯაჭვი
+b = ''
+xs = (200, 420, 640, 860)
+for x1, x2 in zip(xs, xs[1:]):
+    b += f'<line x1="{x1}" y1="300" x2="{x2}" y2="300" stroke="#B4530F" stroke-width="8"/>'
+for i, (x, h, m) in enumerate(zip(xs, ('7b1e004', 'a3f9c21', 'c44d0e9', 'e12f7a3'), ('პირველი', 'მეორე', 'ფოტო', 'ბოლო'))):
+    b += f'<circle cx="{x}" cy="300" r="34" fill="{PAPER}" stroke="#B4530F" stroke-width="8"/>'
+    b += txt(x, 380, h, 20, '#5A6468', 400, 'middle') + geo(x, 415, m, 22, INK, 600, 'middle')
+b += f'<rect x="790" y="140" width="140" height="56" rx="28" fill="#B4530F"/>' + txt(860, 176, 'HEAD', 24, PAPER, 700, 'middle')
+b += arrow(860, 200, 860, 255, '#B4530F', 5)
+b += f'<rect x="960" y="250" width="180" height="100" rx="14" fill="{INK}"/>' + txt(1050, 295, 'git', 26, MINT, 700, 'middle') + txt(1050, 328, 'commit', 22, '#E8EEEC', 400, 'middle')
+b += window(150, 470, 520, 110, dark=True) + txt(180, 548, '$ git log --oneline', 24, MINT, 700)
+scenes['guides/git-basics'] = svg('git', b, 'git')
+
+# ტერმინალი — საქაღალდეების ხე და ბრძანებები
+b = window(80, 90, 560, 460, dark=True, title='bash')
+for i, (t, c) in enumerate((('~$ pwd', MINT), ('/home/nino', '#E8EEEC'), ('~$ mkdir school', MINT), ('~$ cd school', MINT), ('~/school$ ls', MINT), ('math  informatics', '#E8EEEC'), ('~/school$ _', MINT))):
+    b += txt(115, 190 + i * 48, t, 24, c, 700 if c == MINT else 400)
+b += folder(720, 120, 200, 110, TEAL, '~', PAPER)
+b += f'<path d="M760 235 V470 M760 330 H800 M760 470 H800" stroke="{INK}" stroke-width="4" fill="none"/>'
+b += folder(800, 280, 230, 100, AMBER, 'school')
+b += folder(800, 420, 230, 100, '#D8D0BC', 'Documents')
+scenes['guides/terminal'] = svg('linux', b, 'terminal')
+
+# Python — პირველი პროგრამა
+b = window(90, 90, 560, 450, title='hello.py')
+code = ((0, 'name', BLUE, ' = input("რა გქვია? ")'), (0, 'print', BLUE, '("გამარჯობა,", name)'), (0, '', INK, ''), (0, 'if', '#B4530F', ' age &lt; 18:'), (1, 'print', BLUE, '("მოსწავლე ხარ")'))
+for i, (ind, k, c, r) in enumerate(code):
+    if k: b += txt(120 + ind * 48, 200 + i * 50, f'<tspan fill="{c}" font-weight="700">{k}</tspan><tspan xml:space="preserve">{r}</tspan>', 22, INK, 400)
+b += arrow(670, 315, 730, 315, INK, 6)
+b += window(750, 150, 380, 330, dark=True, title='python hello.py')
+b += geo(780, 240, 'რა გქვია? ნინო', 22, '#E8EEEC', 400) + geo(780, 290, 'გამარჯობა, ნინო', 22, MINT, 600) + geo(780, 340, 'მოსწავლე ხარ', 22, AMBER, 600)
+scenes['guides/python-start'] = svg('py', b, 'python')
+
 # ───────────────────────── გენერაცია ─────────────────────────
 def chrome():
     for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
