@@ -447,3 +447,8 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
   table.cards td:first-child { font-weight: 700; font-size: 16px; color: var(--accent); padding-bottom: 6px; }
   table.cards td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 600; letter-spacing: .03em; color: var(--muted); }
 }
+
+// კომენტარები
+.comments { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+.comments h2 { font-size: clamp(24px, 5vw, 30px); margin-bottom: 8px; }
+.comments__note { font-size: 15px; margin: 0 0 24px; }
