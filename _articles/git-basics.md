@@ -29,8 +29,8 @@ Git შენს კომპიუტერზე მუშაობს და 
 
 ```bash
 git --version
-git config --global user.name "ნინო ბერიძე"
-git config --global user.email "nino@example.com"
+git config --global user.name "ლუკა მესხი"
+git config --global user.email "luka@example.com"
 ```
 
 ელფოსტად ის მისამართი მიუთითე, რომლითაც GitHub-ზე ხარ დარეგისტრირებული (ან დარეგისტრირდები).

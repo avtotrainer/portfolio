@@ -109,10 +109,10 @@ HTML ტექსტია, რომელშიც ყოველ ნაწ�
 &lt;html lang="ka"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
-  &lt;title&gt;ნინო&lt;/title&gt;
+  &lt;title&gt;ლუკა&lt;/title&gt;
 &lt;/head&gt;
 &lt;body&gt;
-  &lt;h1&gt;ნინო ბერიძე&lt;/h1&gt;
+  &lt;h1&gt;ლუკა მესხი&lt;/h1&gt;
   &lt;p&gt;ვსწავლობ მე-9 კლასში და &lt;strong&gt;ძალიან&lt;/strong&gt; მიყვარს კომპიუტერები.&lt;/p&gt;
   &lt;ul&gt;
     &lt;li&gt;ინფორმატიკა&lt;/li&gt;

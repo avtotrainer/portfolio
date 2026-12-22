@@ -169,7 +169,7 @@ scenes['posts/github_hosting'] = svg('git', b, 'free hosting')
 # 7. skel — /etc/skel → home
 b = folder(120, 220, 300, 200, TEAL, '/etc/skel', PAPER)
 b += txt(150, 300, '.bashrc', 20, PAPER) + txt(150, 330, '.zshrc', 20, PAPER) + txt(150, 360, '.config/', 20, PAPER)
-for i, name in enumerate(('/home/nino', '/home/giorgi', '/home/ana')):
+for i, name in enumerate(('/home/luka', '/home/giorgi', '/home/ana')):
     y = 110 + i * 165
     b += folder(780, y, 300, 130, PAPER, name)
     b += f'<path d="M430 320 C600 320 600 {y+65} 770 {y+65}" stroke="{INK}" stroke-width="4" fill="none"/>'
@@ -487,7 +487,7 @@ scenes['guides/git-basics'] = svg('git', b, 'git')
 
 # ტერმინალი — საქაღალდეების ხე და ბრძანებები
 b = window(80, 90, 560, 460, dark=True, title='bash')
-for i, (t, c) in enumerate((('~$ pwd', MINT), ('/home/nino', '#E8EEEC'), ('~$ mkdir school', MINT), ('~$ cd school', MINT), ('~/school$ ls', MINT), ('math  informatics', '#E8EEEC'), ('~/school$ _', MINT))):
+for i, (t, c) in enumerate((('~$ pwd', MINT), ('/home/luka', '#E8EEEC'), ('~$ mkdir school', MINT), ('~$ cd school', MINT), ('~/school$ ls', MINT), ('math  informatics', '#E8EEEC'), ('~/school$ _', MINT))):
     b += txt(115, 190 + i * 48, t, 24, c, 700 if c == MINT else 400)
 b += folder(720, 120, 200, 110, TEAL, '~', PAPER)
 b += f'<path d="M760 235 V470 M760 330 H800 M760 470 H800" stroke="{INK}" stroke-width="4" fill="none"/>'
@@ -502,7 +502,7 @@ for i, (ind, k, c, r) in enumerate(code):
     if k: b += txt(120 + ind * 48, 200 + i * 50, f'<tspan fill="{c}" font-weight="700">{k}</tspan><tspan xml:space="preserve">{r}</tspan>', 22, INK, 400)
 b += arrow(670, 315, 730, 315, INK, 6)
 b += window(750, 150, 380, 330, dark=True, title='python hello.py')
-b += geo(780, 240, 'რა გქვია? ნინო', 22, '#E8EEEC', 400) + geo(780, 290, 'გამარჯობა, ნინო', 22, MINT, 600) + geo(780, 340, 'მოსწავლე ხარ', 22, AMBER, 600)
+b += geo(780, 240, 'რა გქვია? ლუკა', 22, '#E8EEEC', 400) + geo(780, 290, 'გამარჯობა, ლუკა', 22, MINT, 600) + geo(780, 340, 'მოსწავლე ხარ', 22, AMBER, 600)
 scenes['guides/python-start'] = svg('py', b, 'python')
 
 # ───────────────────────── გენერაცია ─────────────────────────
