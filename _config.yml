@@ -138,6 +138,7 @@ include:
 
 exclude:
   - README.md
+  - CLAUDE.md
   - LICENSE
   - Gemfile
   - Gemfile.lock
