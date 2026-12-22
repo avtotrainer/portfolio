@@ -57,6 +57,7 @@
     - { url: /blog/2024/maps/, title: ცხელი კლავიშები Sway-ში }
     - { url: /envi/xev/, title: კლავიშის კოდები და ტაჩპედი }
     - { url: /blog/2024/skel/, title: ახალი მომხმარებლის შაბლონი }
+    - { url: /linux/nixos/, title: NixOS — სისტემა ერთ ფაილში }
 
 - id: editor
   title: Neovim რედაქტორი

@@ -516,6 +516,19 @@ for i, (t, c) in enumerate((('PS C:\\> Get-Location', '#F5F5A0'), ('C:\\Users\\l
     b += txt(655, 200 + i * 48, t, 20, c, 700 if c != '#E8EEEC' else 400)
 scenes['guides/windows-terminal'] = svg('env', b, 'bash ↔ powershell')
 
+# NixOS — ერთი ფაილი → აწყობა → თაობები
+b = window(70, 110, 470, 420, title='configuration.nix')
+for i, (ind, t, c) in enumerate(((0, '{', INK), (1, 'systemPackages = [', TEAL), (2, 'git htop firefox', INK), (1, '];', TEAL), (1, 'openssh.enable', TEAL), (2, '= true;', INK), (0, '}', INK))):
+    b += txt(100 + ind * 28, 200 + i * 42, t, 22, c, 700 if c == TEAL else 400)
+b += f'<rect x="575" y="275" width="200" height="90" rx="14" fill="{INK}"/>' + txt(675, 312, 'nixos-', 20, MINT, 700, 'middle') + txt(675, 342, 'rebuild', 20, MINT, 700, 'middle')
+b += arrow(545, 320, 570, 320, INK, 5) + arrow(780, 320, 820, 320, INK, 5)
+for i, (g, c) in enumerate((('#41  ✓', MINT), ('#40', PAPER), ('#39', PAPER), ('#38', PAPER))):
+    y = 130 + i * 100
+    b += f'<rect x="840" y="{y}" width="290" height="80" rx="14" fill="{c}" stroke="#C9BFA6" stroke-width="2"/>' + txt(870, y + 50, 'generation ' + g, 22, INK, 700 if i == 0 else 400)
+b += f'<path d="M1135 170 C1185 180 1185 260 1142 268" stroke="{CORAL}" stroke-width="4" fill="none"/><path d="M1156 256l-14 12 17 8" stroke="{CORAL}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+b += txt(985, 560, 'rollback: #41 → #40', 20, CORAL, 700, 'middle')
+scenes['guides/nixos'] = svg('linux', b, 'nixos')
+
 # ───────────────────────── გენერაცია ─────────────────────────
 def chrome():
     for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',

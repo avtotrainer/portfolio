@@ -19,6 +19,7 @@ topics:
       - { title: Linux-ები, url: /linux/intro/ }
       - { title: ტერმინალი, url: /linux/terminal/ }
       - { title: Windows-ის ტერმინალი, url: /articles/windows-terminal/ }
+      - { title: NixOS, url: /linux/nixos/ }
       - { title: NvChad, url: /blog/2024/nvchad/ }
       - { title: NvimTree, url: /articles/nvimtree/ }
       - { title: ZSH, url: /articles/szh/ }
