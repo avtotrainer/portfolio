@@ -90,3 +90,13 @@
   var initial = decodeURIComponent(location.hash.slice(1));
   if (initial) apply(initial);
 })();
+
+// ცხრილი კლასით .cards — ტელეფონზე ბარათებად: ყოველ უჯრას სვეტის სათაური ეწერება
+(function () {
+  document.querySelectorAll('.prose table.cards').forEach(function (table) {
+    var heads = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
+    table.querySelectorAll('tbody tr').forEach(function (tr) {
+      Array.prototype.forEach.call(tr.children, function (td, i) { if (heads[i]) td.setAttribute('data-label', heads[i]); });
+    });
+  });
+})();

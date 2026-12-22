@@ -436,3 +436,14 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
   .pathcard__t { flex: 1 1 calc(100% - 40px); }
   .pathcard__steps .level { margin-left: 32px; }
 }
+
+// ცხრილი-ბარათები ტელეფონზე (markdown-ში ცხრილის ქვეშ: {: .cards})
+@media (max-width: 560px) {
+  .table-wrap > table.cards { display: block; width: auto; border: 0; font-size: 15px; }
+  table.cards thead { display: none; }
+  table.cards tbody { display: grid; gap: 12px; }
+  table.cards tr { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
+  table.cards td { display: block; border: 0; padding: 3px 0; }
+  table.cards td:first-child { font-weight: 700; font-size: 16px; color: var(--accent); padding-bottom: 6px; }
+  table.cards td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 600; letter-spacing: .03em; color: var(--muted); }
+}
