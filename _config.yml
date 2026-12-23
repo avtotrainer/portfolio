@@ -25,57 +25,20 @@ defaults:
       path: ""
     values:
       image: /assets/images/og.jpg
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: post
-  - scope:
-      path: ""
-      type: articles
-    values:
-      layout: post
-  - scope:
-      path: ""
-      type: python
-    values:
-      layout: post
-  - scope:
-      path: ""
-      type: linux
-    values:
-      layout: post
-  - scope:
-      path: ""
-      type: envi
-    values:
-      layout: post
-  - scope:
-      path: ""
-      type: projects
-    values:
-      layout: post
 
-# ბლოგი
-paginate: 30
-permalink: /blog/:year/:title/
-paginate_path: /blog/page:num/
+# სწავლის შიგთავსი აქედან გადავიდა; ძველი მისამართები იქ გადაამისამართებს (_plugins/moved.rb, _data/moved.yml)
+moved_to: "https://step.din.ge"
 
 # მთავარი მენიუ
 navigation:
-  - title: მთავარი
-    url: /
-  - title: სწავლა
-    url: /paths/
-  - title: სახელმძღვანელოები
-    url: /articles/
-  - title: ბლოგი
-    url: /blog/
-  - title: ეს საიტი
-    url: /about/
-
-# სკოლების ბლოკი მთავარ გვერდზე (იხ. collections → projects)
-show_schools: false
+  - title: ჩემ შესახებ
+    url: /#about
+  - title: რას ვასწავლი
+    url: /#teach
+  - title: დინჯი ნაბიჯი
+    url: https://step.din.ge
+  - title: კონტაქტი
+    url: /#contact
 
 # Cloudflare Web Analytics — beacon token (ცარიელი = გამორთულია)
 cloudflare_analytics: d8339adc658241e0970ba8711891db40
@@ -83,58 +46,9 @@ cloudflare_analytics: d8339adc658241e0970ba8711891db40
 # Google Analytics (ცარიელი = გამორთულია)
 analytics:
 
-# კომენტარები (Giscus → GitHub Discussions). category_id ცარიელი = გამორთულია
-giscus:
-  repo: avtotrainer/portfolio
-  repo_id: R_kgDOLbDXDA
-  category: Announcements
-  category_id: DIC_kwDOLbDXDM4DODo5
-
 # Markdown
 highlighter: rouge
 markdown: kramdown
-
-# კოლექციები
-collections:
-  # სკოლები დროებით დამალულია. დასაბრუნებლად: output: true, show_schools: true,
-  # _pages/projects.md-ში published: true და მენიუში „სკოლები“ (url: /projects/)
-  projects:
-    output: false
-    permalink: /projects/:name/
-    order:
-      - ikaro.md
-      - tetri.md
-  articles:
-    output: true
-    permalink: /articles/:name/
-  python:
-    output: true
-    permalink: /python/:name/
-    order:
-      - start.md
-      - venv.md
-      - pip.md
-  envi:
-    output: true
-    permalink: /envi/:name/
-    order:
-      - this_site.md
-      - szh.md
-      - xev.md
-  linux:
-    output: true
-    permalink: /linux/:name/
-    order:
-      - intro.md
-      - terminal.md
-      - nixos.md
-      - szh.md
-
-sass:
-  style: compressed
-
-include:
-  - _pages
 
 exclude:
   - README.md
@@ -142,15 +56,12 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
-  - nz.zip
   - gitu
-  - npost
   - vendor
   - .github
   - assets/images/profile.png
 
 plugins:
   - jekyll-seo-tag
-  - jekyll-paginate
   - jekyll-email-protect
   - jekyll-target-blank

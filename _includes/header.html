@@ -7,13 +7,9 @@
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="მენიუ">{% include icon.html name="menu" %}</button>
     <nav id="site-nav" class="site-nav" aria-label="მთავარი მენიუ">
-      {%- assign current = page.url | split: '/' | slice: 1 | first | default: '' -%}
-      {%- assign group = current -%}
-      {%- if current == 'python' or current == 'linux' or current == 'envi' -%}{%- assign group = 'articles' -%}{%- endif -%}
-      {%- if current == 'archive' -%}{%- assign group = 'blog' -%}{%- endif -%}
+      {%- comment -%} ერთგვერდიანი საიტი: მენიუს ბმულები ღუზებია ან სხვა საიტზე მიდის, ამიტომ არცერთი არ ინიშნება {%- endcomment -%}
       {%- for link in site.navigation -%}
-        {%- assign seg = link.url | split: '/' | slice: 1 | first | default: '' -%}
-        <a class="mt" href="{{ link.url | relative_url }}"{% if seg == group %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        <a class="mt" href="{{ link.url | relative_url }}">{{ link.title }}</a>
       {%- endfor -%}
     </nav>
   </div>
