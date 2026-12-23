@@ -2,31 +2,18 @@
 layout: default
 ---
 {%- assign step = site.moved_to -%}
-<section class="hero grid-paper" id="about">
+<section class="hero" id="about">
   <div class="wrap hero__in">
     <div class="hero__text">
-      <span class="kicker">{{ site.tagline }}</span>
-      <h1>{{ site.author }}</h1>
-      <p class="lead">ვასწავლი, როგორ ააწყოთ საიტი, გამართოთ გარემო და გაიგოთ ქსელი — მარტივი, უფასო ხელსაწყოებით: Markdown, Jekyll, GitHub, Linux და პითონი.</p>
-      <p class="muted">ვქმნი სასწავლო პროდუქტებს: ჩემი გაკვეთილები „დინჯ ნაბიჯზეა“ — ნაბიჯ-ნაბიჯ, დამწყებებისა და სკოლის ჭკვიანი მოსწავლეებისთვის.</p>
+      {%- comment -%} სახელი და აღწერა მარცხენა ზოლშია; h1 რჩება ეკრანის მკითხველებისა და საძიებოებისთვის {%- endcomment %}
+      <h1 class="sr-only">{{ site.author }} — {{ site.tagline }}</h1>
+      <p class="lead hero__say mt">ვასწავლი, როგორ ააწყოთ საიტი, გამართოთ გარემო და გაიგოთ ქსელი — მარტივი, უფასო ხელსაწყოებით: Markdown, Jekyll, GitHub, Linux და პითონი.</p>
+      <p class="hero__say mt">ვქმნი სასწავლო პროდუქტებს: ჩემი გაკვეთილები „დინჯ ნაბიჯზეა“ — ნაბიჯ-ნაბიჯ, დამწყებებისა და სკოლის მოსწავლეებისათვის.</p>
       <div class="actions">
         <a class="btn btn--primary" href="#products">ჩემი პროდუქტები {% include icon.html name="arrow" %}</a>
         <a class="btn btn--ghost" href="#contact">დამიკავშირდით</a>
       </div>
     </div>
-    <figure class="hero__photo">
-      <picture>
-        <source srcset="{{ '/assets/images/profile.webp' | relative_url }}" type="image/webp">
-        <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="ავთანდილ ფანგანი საკლასო ოთახში, ლეპტოპთან" width="960" height="967">
-      </picture>
-      <div class="term" aria-hidden="true">
-        <div class="term__dots"><i></i><i></i><i></i></div>
-        <div><span>~/pf.din.ge</span> $ ls products</div>
-        {%- for p in site.data.products %}
-        <div class="term__dim">→ {{ p.domain }}</div>
-        {%- endfor %}
-      </div>
-    </figure>
   </div>
 </section>
 

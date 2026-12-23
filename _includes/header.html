@@ -1,9 +1,15 @@
 <a class="skip" href="#content">გადასვლა შინაარსზე</a>
-<header class="site-header">
-  <div class="wrap site-header__in">
-    <a class="brand" href="{{ '/' | relative_url }}">
-      <span class="brand__mark" aria-hidden="true">აფ</span>
-      <span class="brand__text"><strong class="mt">{{ site.title }}</strong><span>pf.din.ge</span></span>
+<aside class="sidebar">
+  <div class="sidebar__in">
+    <a class="sidebar__me" href="{{ '/' | relative_url }}">
+      <picture>
+        <source srcset="{{ '/assets/images/profile.webp' | relative_url }}" type="image/webp">
+        <img class="sidebar__photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="ავთანდილ ფანგანი საკლასო ოთახში, ლეპტოპთან" width="960" height="967">
+      </picture>
+      <span class="sidebar__id">
+        <strong class="sidebar__name mt">{{ site.author }}</strong>
+        <span class="sidebar__role">{{ site.tagline }}</span>
+      </span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="მენიუ">{% include icon.html name="menu" %}</button>
     <nav id="site-nav" class="site-nav" aria-label="მთავარი მენიუ">
@@ -11,6 +17,11 @@
       {%- for link in site.navigation -%}
         <a class="mt" href="{{ link.url | relative_url }}">{{ link.title }}</a>
       {%- endfor -%}
+      <div class="social sidebar__social">
+        {%- if site.facebook %}<a href="https://www.facebook.com/{{ site.facebook }}" aria-label="Facebook — {{ site.facebook }}">{% include icon.html name="facebook" %}</a>{% endif %}
+        {%- if site.github %}<a href="https://github.com/{{ site.github }}" aria-label="GitHub — {{ site.github }}">{% include icon.html name="github" %}</a>{% endif %}
+        {%- if site.email %}<a href="mailto:{{ site.email | encode_email }}" aria-label="ელფოსტა">{% include icon.html name="mail" %}</a>{% endif %}
+      </div>
     </nav>
   </div>
-</header>
+</aside>
