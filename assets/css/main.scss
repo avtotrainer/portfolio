@@ -73,7 +73,7 @@ a.card { color: var(--ink); text-decoration: none; transition: border-color .15s
 a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) { a.card:hover { transform: none; } }
 .tag { font-size: 13px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 3px 12px; border-radius: 999px; white-space: nowrap; }
-.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px; border-radius: 12px; font-weight: 600; text-decoration: none !important; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px; border-radius: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; text-decoration: none !important; } // მთავრული
 .btn--primary { background: var(--accent); color: var(--paper); }
 .btn--primary:hover { background: var(--accent-hover); color: var(--paper); }
 .btn--ghost { border: 1.5px solid var(--ink); color: var(--ink); }
