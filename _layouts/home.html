@@ -8,9 +8,9 @@ layout: default
       <span class="kicker">{{ site.tagline }}</span>
       <h1>{{ site.author }}</h1>
       <p class="lead">ვასწავლი, როგორ ააწყოთ საიტი, გამართოთ გარემო და გაიგოთ ქსელი — მარტივი, უფასო ხელსაწყოებით: Markdown, Jekyll, GitHub, Linux და პითონი.</p>
-      <p class="muted">ჩემს გაკვეთილებს „დინჯ ნაბიჯზე“ ვაგროვებ — ნაბიჯ-ნაბიჯ, დამწყებებისა და სკოლის ჭკვიანი მოსწავლეებისთვის.</p>
+      <p class="muted">ვქმნი სასწავლო პროდუქტებს: ჩემი გაკვეთილები „დინჯ ნაბიჯზეა“ — ნაბიჯ-ნაბიჯ, დამწყებებისა და სკოლის ჭკვიანი მოსწავლეებისთვის.</p>
       <div class="actions">
-        <a class="btn btn--primary" href="{{ step }}">გაკვეთილები — დინჯი ნაბიჯი {% include icon.html name="arrow" %}</a>
+        <a class="btn btn--primary" href="#products">ჩემი პროდუქტები {% include icon.html name="arrow" %}</a>
         <a class="btn btn--ghost" href="#contact">დამიკავშირდით</a>
       </div>
     </div>
@@ -21,11 +21,53 @@ layout: default
       </picture>
       <div class="term" aria-hidden="true">
         <div class="term__dots"><i></i><i></i><i></i></div>
-        <div><span>~/pf.din.ge</span> $ whoami</div>
-        <div class="term__dim">→ მასწავლებელი · ტრენერი</div>
-        <div class="term__dim">→ step.din.ge</div>
+        <div><span>~/pf.din.ge</span> $ ls products</div>
+        {%- for p in site.data.products %}
+        <div class="term__dim">→ {{ p.domain }}</div>
+        {%- endfor %}
       </div>
     </figure>
+  </div>
+</section>
+
+<section class="wrap section" id="products">
+  <div class="section__head">
+    <div><span class="kicker">რას ვქმნი</span><h2>ჩემი პროდუქტები</h2></div>
+  </div>
+  <div class="products">
+    {%- for p in site.data.products %}
+    <article class="card product">
+      <a class="browser" href="{{ p.url }}" aria-label="{{ p.name }} — {{ p.domain }}">
+        <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>{{ p.domain }}</span></div>
+        {%- if p.preview == 'step' %}
+        <div class="browser__body browser__body--step" aria-hidden="true">
+          <span class="pv-mark">{{ p.mark }}</span>
+          <strong class="pv-title mt">{{ p.name }}</strong>
+          <ol class="pv-stairs">
+            <li class="is-done">01 Markdown</li><li class="is-done">02 HTML</li><li class="is-now">03 CSS</li><li>04 Jekyll</li><li>05 საკუთარი დომენი</li>
+          </ol>
+        </div>
+        {%- else %}
+        <div class="browser__body browser__body--word" aria-hidden="true">
+          <strong class="pv-word">{{ p.domain }}</strong>
+          {%- if p.status == 'soon' %}<span class="pv-soon mt">მალე</span>{% endif %}
+        </div>
+        {%- endif %}
+      </a>
+      <div class="product__info">
+        <div class="product__head">
+          <h3>{{ p.name }}</h3>
+          {%- if p.status == 'live' %}<span class="status status--live mt">ცოცხალია</span>{% else %}<span class="status status--soon mt">მზადდება</span>{% endif %}
+        </div>
+        <p class="product__lead">{{ p.lead }}</p>
+        <p class="muted">{{ p.text }}</p>
+        {%- if p.tags.size > 0 %}
+        <ul class="product__tags">{% for t in p.tags %}<li class="tag">{{ t }}</li>{% endfor %}</ul>
+        {%- endif %}
+        <a class="more" href="{{ p.url }}">{{ p.domain }} →</a>
+      </div>
+    </article>
+    {%- endfor %}
   </div>
 </section>
 
@@ -45,16 +87,22 @@ layout: default
   </div>
 </section>
 
-<section class="dark-band">
-  <div class="wrap dark-band__in">
-    <div>
-      <span class="kicker kicker--light">step.din.ge</span>
-      <h2>დინჯი ნაბიჯი</h2>
-      <p>ყველა სახელმძღვანელო, ბლოგის ჩანაწერი და სწავლის გზა ერთ ადგილას. ყოველ სტატიას აქვს „პასპორტი“ — დონე, რა გჭირდება და რას ისწავლი — და ბოლოს „შემდეგი ნაბიჯი“.</p>
-      <a href="{{ step }}">გადასვლა „დინჯ ნაბიჯზე“ →</a>
-    </div>
-    <div class="pipeline" aria-label="ერთი ნაბიჯი, შემდეგ კიდევ ერთი, შემდეგ საკუთარი საიტი">
-      <span>ნაბიჯი</span><b aria-hidden="true">→</b><span>ნაბიჯი</span><b aria-hidden="true">→</b><span>ნაბიჯი</span><b aria-hidden="true">→</b><span class="pipeline__end">შენი საიტი</span>
-    </div>
+<section class="wrap section" id="essays">
+  <div class="section__head">
+    <div><span class="kicker">ფიქრები</span><h2>ესეები</h2></div>
+  </div>
+  <div class="essays">
+    {%- assign essays = site.essays | sort: 'date' | reverse %}
+    {%- for e in essays %}
+    <a class="card essay" href="{{ e.url | relative_url }}">
+      {%- if e.image %}<img src="{{ e.image | relative_url }}" alt="" loading="lazy">{% endif %}
+      <div class="essay__body">
+        <span class="muted">{{ e.date | date: '%Y' }}</span>
+        <h3>{{ e.title }}</h3>
+        {%- if e.description %}<p class="muted">{{ e.description }}</p>{% endif %}
+        <span class="more">წაკითხვა →</span>
+      </div>
+    </a>
+    {%- endfor %}
   </div>
 </section>

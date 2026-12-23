@@ -1,5 +1,6 @@
 # 2026-12-23: სწავლის შიგთავსი step.din.ge-ზე გადავიდა.
 # ამ მისამართებზე pf.din.ge გადაამისამართებს step.din.ge-ს იმავე გვერდზე (_plugins/moved.rb).
+# { from, to } ფორმა — გადამისამართება ამავე საიტის სხვა გვერდზე.
 - /about/
 - /archive/
 - /articles/
@@ -25,7 +26,7 @@
 - /blog/2024/ghub_https/
 - /blog/2024/github_hosting/
 - /blog/2024/gitpull/
-- /blog/2024/intro/
+- { from: /blog/2024/intro/, to: /essays/informatics/ }
 - /blog/2024/local-jekyll/
 - /blog/2024/maps/
 - /blog/2024/nmap/

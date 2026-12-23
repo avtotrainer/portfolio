@@ -25,6 +25,17 @@ defaults:
       path: ""
     values:
       image: /assets/images/og.jpg
+  - scope:
+      path: ""
+      type: essays
+    values:
+      layout: essay
+
+# ესეები — _essays/*.md → /essays/<სახელი>/
+collections:
+  essays:
+    output: true
+    permalink: /essays/:name/
 
 # სწავლის შიგთავსი აქედან გადავიდა; ძველი მისამართები იქ გადაამისამართებს (_plugins/moved.rb, _data/moved.yml)
 moved_to: "https://step.din.ge"
@@ -33,10 +44,12 @@ moved_to: "https://step.din.ge"
 navigation:
   - title: ჩემ შესახებ
     url: /#about
+  - title: პროდუქტები
+    url: /#products
   - title: რას ვასწავლი
     url: /#teach
-  - title: დინჯი ნაბიჯი
-    url: https://step.din.ge
+  - title: ესეები
+    url: /#essays
   - title: კონტაქტი
     url: /#contact
 
