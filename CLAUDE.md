@@ -35,7 +35,7 @@ DNS is on Cloudflare. The din.ge A records and the www CNAME must stay **DNS-onl
   - `_pages/404.md` sends any other unknown path there too.
   - Do not reuse those paths for new pages here.
 - **Mtavruli:** `_plugins/mtavruli.rb` turns Georgian text in `h1`–`h6` and in elements with `class="mt"` into Mtavruli.
-- **Styles:** `assets/css/main.scss` is shared with the step site. It still holds rules for article pages, which this site no longer uses.
+- **Styles:** `assets/css/main.scss` started as a copy of the step site's. din.ge deliberately uses **no serif font** (`--serif` points to the sans stack) so it looks different from step.din.ge — keep it that way. It still holds rules for article pages, which this site no longer uses.
 - **Analytics:** Cloudflare Web Analytics token is in `cloudflare_analytics`. It is public.
 
 ## Writing conventions

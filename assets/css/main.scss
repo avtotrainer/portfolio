@@ -21,7 +21,7 @@
   --code-ink: #E8EEEC;
   --grid: #E9E3D3;
   --radius: 20px;
-  --serif: 'Noto Serif Georgian', Georgia, serif;
+  --serif: var(--sans); // din.ge სერიფს არ იყენებს — step.din.ge-სგან გასარჩევად
   --sans: 'Noto Sans Georgian', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
 }
