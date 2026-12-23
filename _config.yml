@@ -42,7 +42,7 @@ moved_to: "https://step.din.ge"
 
 # მთავარი მენიუ
 navigation:
-  - title: ჩემ შესახებ
+  - title: ჩემს შესახებ
     url: /#about
   - title: პროდუქტები
     url: /#products
