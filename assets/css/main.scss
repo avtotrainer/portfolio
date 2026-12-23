@@ -97,7 +97,8 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
   .shell { display: block; }
   .sidebar { border-right: 0; border-bottom: 1px solid var(--line-2); }
   .sidebar__in { position: static; max-height: none; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; }
-  .sidebar__me { flex-direction: row; align-items: center; gap: 12px; }
+  .sidebar__me { flex: 1 1 0; min-width: 0; flex-direction: row; align-items: center; gap: 12px; }
+  .nav-toggle { flex: none; }
   .sidebar__photo { width: 52px; border-width: 3px; border-radius: 14px; box-shadow: none; }
   .sidebar__name { font-size: 17px; }
   .sidebar__role { font-size: 13px; }
