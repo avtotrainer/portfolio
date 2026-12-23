@@ -5,10 +5,10 @@ layout: default
 <section class="hero" id="about">
   <div class="wrap hero__in">
     <div class="hero__text">
-      <span class="kicker">{{ site.tagline }}</span>
-      <h1>{{ site.author }}</h1>
-      <p class="lead">ვასწავლი, როგორ ააწყოთ საიტი, გამართოთ გარემო და გაიგოთ ქსელი — მარტივი, უფასო ხელსაწყოებით: Markdown, Jekyll, GitHub, Linux და პითონი.</p>
-      <p class="muted">ვქმნი სასწავლო პროდუქტებს: ჩემი გაკვეთილები „დინჯ ნაბიჯზეა“ — ნაბიჯ-ნაბიჯ, დამწყებებისა და სკოლის ჭკვიანი მოსწავლეებისთვის.</p>
+      {%- comment -%} სახელი და აღწერა მარცხენა ზოლშია; h1 რჩება ეკრანის მკითხველებისა და საძიებოებისთვის {%- endcomment %}
+      <h1 class="sr-only">{{ site.author }} — {{ site.tagline }}</h1>
+      <p class="lead hero__say mt">ვასწავლი, როგორ ააწყოთ საიტი, გამართოთ გარემო და გაიგოთ ქსელი — მარტივი, უფასო ხელსაწყოებით: Markdown, Jekyll, GitHub, Linux და პითონი.</p>
+      <p class="hero__say mt">ვქმნი სასწავლო პროდუქტებს: ჩემი გაკვეთილები „დინჯ ნაბიჯზეა“ — ნაბიჯ-ნაბიჯ, დამწყებებისა და სკოლის მოსწავლეებისათვის.</p>
       <div class="actions">
         <a class="btn btn--primary" href="#products">ჩემი პროდუქტები {% include icon.html name="arrow" %}</a>
         <a class="btn btn--ghost" href="#contact">დამიკავშირდით</a>
