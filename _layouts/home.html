@@ -47,6 +47,11 @@ layout: default
             <li class="is-done">01 Markdown</li><li class="is-done">02 HTML</li><li class="is-now">03 CSS</li><li>04 Jekyll</li><li>05 საკუთარი დომენი</li>
           </ol>
         </div>
+        {%- elsif p.preview == 'tree' %}
+        <div class="browser__body browser__body--tree">
+          {% include pv-inu.svg %}
+          {%- if p.status == 'soon' %}<span class="pv-soon pv-soon--corner mt">მალე</span>{% endif %}
+        </div>
         {%- else %}
         <div class="browser__body browser__body--word" aria-hidden="true">
           <strong class="pv-word">{{ p.domain }}</strong>
