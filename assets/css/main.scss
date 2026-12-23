@@ -488,6 +488,9 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 .browser__body--word { background: radial-gradient(circle at 30% 20%, #2C4A4F, #1B2428 70%); align-items: center; justify-content: center; gap: 14px; }
 .pv-word { font: 700 clamp(36px, 5vw, 56px) var(--mono); letter-spacing: -.02em; color: #E8EEEC; }
 .pv-soon { font-size: 13px; font-weight: 700; color: #1B2428; background: #E5B94C; padding: 4px 12px; border-radius: 999px; }
+.browser__body--tree { position: relative; padding: 12px 16px; background: radial-gradient(circle at 50% 15%, #2C4A4F, #1B2428 75%); align-items: center; justify-content: center; }
+.pv-tree { width: 100%; height: 100%; }
+.pv-soon--corner { position: absolute; top: 14px; right: 14px; }
 // ესეები
 .essays { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 24px; }
 .essay { display: flex; flex-direction: column; overflow: hidden; text-decoration: none; color: inherit; padding: 0; transition: transform .15s, border-color .15s; }
