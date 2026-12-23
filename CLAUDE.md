@@ -4,11 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-One-page portfolio of a Georgian computer-science teacher, live at **https://pf.din.ge**. It is a Jekyll 4 site, built by GitHub Actions and hosted on GitHub Pages. All content is in **Georgian**. The `README.md` is the upstream "Gradfolio" theme readme and does not describe this site.
+One-page portfolio of a Georgian computer-science teacher, live at **https://din.ge** (www.din.ge → din.ge is done by GitHub Pages; the old address pf.din.ge is a Cloudflare redirect to the same path on din.ge, since 2026-12-23). It is a Jekyll 4 site, built by GitHub Actions and hosted on GitHub Pages. All content is in **Georgian**. The `README.md` is the upstream "Gradfolio" theme readme and does not describe this site.
 
 The lessons (guides, blog, learning paths, comments) moved on 2026-12-23 to the separate site **„დინჯი ნაბიჯი" — https://step.din.ge**, repo `avtotrainer/step` (local copy at `../step`). Lesson content belongs there, not here. This repo keeps the full history from before the move.
 
-DNS is on Cloudflare. pf.din.ge must stay **DNS-only (grey cloud)**, or GitHub's HTTPS certificate renewal breaks.
+DNS is on Cloudflare. The din.ge A records and the www CNAME must stay **DNS-only (grey cloud)**, or GitHub's HTTPS certificate renewal breaks. The MX records belong to Google Workspace mail — leave them alone.
 
 ## Build and deploy
 
@@ -24,7 +24,7 @@ DNS is on Cloudflare. pf.din.ge must stay **DNS-only (grey cloud)**, or GitHub's
 
 - **Page:** the whole site is `index.md` → `_layouts/home.html`.
   - Sections: about (`#about`), my products (`#products`, cards from `_data/products.yml`, with a CSS "browser window" preview chosen by `preview:`), what I teach (`#teach`, cards from `_data/teach.yml`), essays (`#essays`), and the contact footer.
-  - Products are the author's own sites: step.din.ge („დინჯი ნაბიჯი") and inu.ge (an in-progress platform on the author's own server). Don't describe inu.ge beyond what the author has said.
+  - Products are the author's own sites: step.din.ge („დინჯი ნაბიჯი") and inu.ge (in progress: the genealogy site of the author's family branch, named after Inu, the oldest known ancestor of that branch; self-hosted). Don't add family facts the author hasn't given.
 - **Essays:** the `essays` collection (`_essays/*.md`, layout `essay`, URL `/essays/:name/`). Personal essays stay on this site; lessons go to step.din.ge.
   - The menu comes from `navigation` in `_config.yml`.
 - **Links to step.din.ge:** they use `site.moved_to`.
