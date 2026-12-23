@@ -499,3 +499,10 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 @media (max-width: 820px) {
   .product { grid-template-columns: 1fr; gap: 24px; padding: 20px; }
 }
+@media (min-width: 760px) {
+  .essays { grid-template-columns: 1fr; }
+  .essay { flex-direction: row; align-items: stretch; }
+  .essay img { width: 44%; aspect-ratio: auto; min-height: 240px; }
+  .essay__body { flex: 1; justify-content: center; padding: 28px 32px; }
+  .essay__body h3 { font-size: 24px; }
+}
