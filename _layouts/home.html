@@ -41,7 +41,7 @@ layout: default
         <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>{{ p.domain }}</span></div>
         {%- if p.preview == 'step' %}
         <div class="browser__body browser__body--step" aria-hidden="true">
-          <span class="pv-mark">{{ p.mark }}</span>
+          <svg class="pv-mark" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#0E6E66"/><circle cx="17" cy="47" r="4" fill="#FFFDF8" opacity=".5"/><circle cx="29" cy="37" r="5.2" fill="#FFFDF8" opacity=".8"/><circle cx="43.5" cy="25" r="7" fill="#F0A35E"/></svg>
           <strong class="pv-title mt">{{ p.name }}</strong>
           <ol class="pv-stairs">
             <li class="is-done">01 Markdown</li><li class="is-done">02 HTML</li><li class="is-now">03 CSS</li><li>04 Jekyll</li><li>05 საკუთარი დომენი</li>
