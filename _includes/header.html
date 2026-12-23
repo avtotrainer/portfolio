@@ -17,6 +17,11 @@
       {%- for link in site.navigation -%}
         <a class="mt" href="{{ link.url | relative_url }}">{{ link.title }}</a>
       {%- endfor -%}
+      <div class="social sidebar__social">
+        {%- if site.facebook %}<a href="https://www.facebook.com/{{ site.facebook }}" aria-label="Facebook — {{ site.facebook }}">{% include icon.html name="facebook" %}</a>{% endif %}
+        {%- if site.github %}<a href="https://github.com/{{ site.github }}" aria-label="GitHub — {{ site.github }}">{% include icon.html name="github" %}</a>{% endif %}
+        {%- if site.email %}<a href="mailto:{{ site.email | encode_email }}" aria-label="ელფოსტა">{% include icon.html name="mail" %}</a>{% endif %}
+      </div>
     </nav>
   </div>
 </aside>
