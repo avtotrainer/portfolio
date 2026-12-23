@@ -1,5 +1,0 @@
-<div class="post-grid" data-filter-grid>
-  {%- for doc in include.docs %}{% unless doc.index == false %}
-  {% include guide-card.html doc=doc more=include.more %}
-  {%- endunless %}{% endfor %}
-</div>

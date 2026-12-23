@@ -1,0 +1,6 @@
+# „რას ვასწავლი“ — ბარათები მიდის step.din.ge/paths/#<id>-ზე (იქაური _data/paths.yml-ის id-ები)
+- { id: first-site, glyph: "</>", title: ვებ-საიტები, desc: "Markdown, HTML, CSS და Jekyll — საკუთარ დომენზე გამოქვეყნებულ საიტამდე." }
+- { id: terminal, glyph: "$_", title: Linux და ტერმინალი, desc: "სისტემის არჩევიდან ტერმინალისა და გარემოს სრულ მორგებამდე." }
+- { id: network, glyph: "⇄", title: ქსელები, desc: "როგორ პოულობს კომპიუტერი ერთმანეთს — მისამართები, სახელები, SSH." }
+- { id: git, glyph: "git", title: Git და GitHub, desc: "კოდის შენახვა, გაგზავნა და სინქრონიზაცია." }
+- { id: python, glyph: "py", title: პითონი, desc: "დაყენებიდან პირველ პროგრამამდე და სუფთა გარემომდე." }

@@ -452,3 +452,7 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 .comments { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
 .comments h2 { font-size: clamp(24px, 5vw, 30px); margin-bottom: 8px; }
 .comments__note { font-size: 15px; margin: 0 0 24px; }
+
+// პორტფოლიო: სწავლის გზის ბარათი-ბმული
+.topic--link { text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 8px; transition: transform .15s, border-color .15s; }
+.topic--link:hover { transform: translateY(-2px); border-color: var(--accent); }
