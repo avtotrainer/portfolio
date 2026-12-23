@@ -478,7 +478,7 @@ h1, h2, h3, h4, .mt { letter-spacing: .02em; }
 .browser__bar span { margin-left: 10px; flex: 1; background: #1B2428; color: #A9B5B2; border-radius: 8px; padding: 4px 12px; font: 13px var(--mono); }
 .browser__body { aspect-ratio: 16 / 10; padding: 24px 28px; color: #E8EEEC; display: flex; flex-direction: column; }
 .browser__body--step { background: linear-gradient(160deg, #1B2428, #20343A); gap: 8px; }
-.pv-mark { width: 40px; height: 40px; border-radius: 12px; background: #0E6E66; display: grid; place-items: center; font-weight: 700; }
+.pv-mark { width: 40px; height: 40px; display: block; }
 .pv-title { font-family: var(--serif); font-size: clamp(20px, 2.6vw, 28px); }
 .pv-stairs { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; font: 13px var(--mono); color: #6B7875; }
 .pv-stairs li:nth-child(2) { margin-left: 14px; } .pv-stairs li:nth-child(3) { margin-left: 28px; }
