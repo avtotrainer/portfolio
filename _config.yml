@@ -50,6 +50,9 @@ analytics:
 highlighter: rouge
 markdown: kramdown
 
+include:
+  - _pages
+
 exclude:
   - README.md
   - CLAUDE.md
