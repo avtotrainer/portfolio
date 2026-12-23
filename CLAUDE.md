@@ -23,12 +23,15 @@ DNS is on Cloudflare. pf.din.ge must stay **DNS-only (grey cloud)**, or GitHub's
 ## Structure
 
 - **Page:** the whole site is `index.md` → `_layouts/home.html`.
-  - Sections: about (`#about`), what I teach (`#teach`, cards from `_data/teach.yml`), a band about „დინჯი ნაბიჯი", and the contact footer.
+  - Sections: about (`#about`), my products (`#products`, cards from `_data/products.yml`, with a CSS "browser window" preview chosen by `preview:`), what I teach (`#teach`, cards from `_data/teach.yml`), essays (`#essays`), and the contact footer.
+  - Products are the author's own sites: step.din.ge („დინჯი ნაბიჯი") and inu.ge (an in-progress platform on the author's own server). Don't describe inu.ge beyond what the author has said.
+- **Essays:** the `essays` collection (`_essays/*.md`, layout `essay`, URL `/essays/:name/`). Personal essays stay on this site; lessons go to step.din.ge.
   - The menu comes from `navigation` in `_config.yml`.
 - **Links to step.din.ge:** they use `site.moved_to`.
   - The teach cards link to `step.din.ge/paths/#<id>`. Their ids must match `_data/paths.yml` in the step repo.
 - **Redirects for old URLs:**
   - `_plugins/moved.rb` creates a stub page for every path in `_data/moved.yml`. The stub carries a canonical link, a meta refresh and `location.replace` to the same path on step.din.ge.
+  - An entry of the form `{ from, to }` redirects to a page on this site instead, e.g. `/blog/2024/intro/` → `/essays/informatics/`.
   - `_pages/404.md` sends any other unknown path there too.
   - Do not reuse those paths for new pages here.
 - **Mtavruli:** `_plugins/mtavruli.rb` turns Georgian text in `h1`–`h6` and in elements with `class="mt"` into Mtavruli.
